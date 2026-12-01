@@ -1,158 +1,158 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T21:10:07.678Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T03:35:37.756Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "Writing Tools For Agents",
-      "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "category": "developer_tools",
+      "signal": "primary",
+      "whyItMatters": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion... For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "Hugging Face Blog surfaced this as a developer tools update. Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Hugging Face Blog; 90 trust, 95 topical match, 87 recency; local score 0.73, cluster 17.",
+      "sourceExcerpt": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "citationUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "contextQuality": "thin public context",
+      "readTime": "3 min"
+    },
+    {
+      "title": "Multiagent Systems",
+      "url": "https://www.anthropic.com/research/multiagent-systems",
       "source": "Anthropic",
       "category": "multi_agent_systems",
       "signal": "primary",
       "whyItMatters": "Official Anthropic page updated in the source sitemap. For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
       "brief": "Anthropic surfaced this as a multi agent systems update. Official Anthropic page updated in the source sitemap.",
       "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Anthropic; 96 trust, 90 topical match, 99 recency; local score 0.75, cluster 16.",
+      "evidence": "Anthropic; 96 trust, 90 topical match, 91 recency; local score 0.74, cluster 16.",
       "sourceExcerpt": "Official Anthropic page updated in the source sitemap.",
-      "citationUrl": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "citationUrl": "https://www.anthropic.com/research/multiagent-systems",
       "contextQuality": "thin public context",
       "readTime": "3 min"
     },
     {
-      "title": "alexsergivan/kwant",
-      "url": "https://github.com/alexsergivan/kwant",
+      "title": "openobserve/openobserve",
+      "url": "https://github.com/openobserve/openobserve",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "alexsergivan/kwant is appearing as builder momentum, not as a verified product claim. Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines.",
+      "whyItMatters": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "openobserve/openobserve is appearing as builder momentum, not as a verified product claim. Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability.",
       "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 702 GitHub stars; local score 0.86, cluster 1.",
-      "sourceExcerpt": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines.",
-      "citationUrl": "https://github.com/alexsergivan/kwant",
+      "evidence": "GitHub AI Systems Search; 23,233 GitHub stars; local score 0.88, cluster 1.",
+      "sourceExcerpt": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability.",
+      "citationUrl": "https://github.com/openobserve/openobserve",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "PrefectHQ/fastmcp",
-      "url": "https://github.com/PrefectHQ/fastmcp",
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "🚀 The fast, Pythonic way to build MCP servers and clients. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "PrefectHQ/fastmcp is appearing as builder momentum, not as a verified product claim. 🚀 The fast, Pythonic way to build MCP servers and clients.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "GitHub AI Systems Search; 28,811 GitHub stars; local score 0.84, cluster 3.",
-      "sourceExcerpt": "🚀 The fast, Pythonic way to build MCP servers and clients.",
-      "citationUrl": "https://github.com/PrefectHQ/fastmcp",
-      "contextQuality": "thin public context",
-      "readTime": "3 min"
-    },
-    {
-      "title": "daniel3303/Equibles",
-      "url": "https://github.com/daniel3303/Equibles",
-      "source": "GitHub AI Systems Search",
-      "category": "multi_agent_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider &... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "daniel3303/Equibles is appearing as builder momentum, not as a verified product claim. Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 64 MCP tools.",
-      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 250 GitHub stars; local score 0.84, cluster 2.",
-      "sourceExcerpt": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trades, short interest, FRED, CFTC/CBOE and daily prices across 64 MCP tools.",
-      "citationUrl": "https://github.com/daniel3303/Equibles",
+      "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 64,209 GitHub stars; local score 0.87, cluster 2.",
+      "sourceExcerpt": "The fastest, litest AI Gateway.",
+      "citationUrl": "https://github.com/BerriAI/litellm",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "wuyoscar/AISafetyHot",
-      "url": "https://github.com/wuyoscar/AISafetyHot",
-      "source": "GitHub AI Systems Search",
-      "category": "model_security",
-      "signal": "builder-signal",
-      "whyItMatters": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment,... Treat it as builder momentum in model security; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "wuyoscar/AISafetyHot is appearing as builder momentum, not as a verified product claim. AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance.",
-      "technicalTakeaway": "Track the repository as a model security signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 2,030 GitHub stars; local score 0.82, cluster 6.",
-      "sourceExcerpt": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance.",
-      "citationUrl": "https://github.com/wuyoscar/AISafetyHot",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "category": "training_infrastructure",
+      "signal": "primary",
+      "whyItMatters": "Manage your Google data with a new setting that lets you opt out of AI training while keeping... For systems readers, the useful lens is training infrastructure: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "Google AI Blog surfaced this as a training infrastructure update. Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
+      "technicalTakeaway": "The systems angle is training infrastructure; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Google AI Blog; 94 trust, 70 topical match, 87 recency; local score 0.70, cluster 21.",
+      "sourceExcerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
+      "citationUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "source": "GitHub AI Systems Search",
+      "category": "multi_agent_systems",
+      "signal": "builder-signal",
+      "whyItMatters": "The Super Game Agent — ship your first $100K game with AI. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "nexu-io/opengame is appearing as builder momentum, not as a verified product claim. The Super Game Agent — ship your first $100K game with AI.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 4,195 GitHub stars; local score 0.86, cluster 3.",
+      "sourceExcerpt": "The Super Game Agent — ship your first $100K game with AI.",
+      "citationUrl": "https://github.com/nexu-io/opengame",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "usestrix/strix",
+      "url": "https://github.com/usestrix/strix",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "usestrix/strix is appearing as builder momentum, not as a verified product claim. Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 78,455 GitHub stars; local score 0.84, cluster 4.",
+      "sourceExcerpt": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "citationUrl": "https://github.com/usestrix/strix",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
       "source": "Hacker News",
-      "category": "multi_agent_systems",
+      "category": "training_infrastructure",
       "signal": "community-signal",
-      "whyItMatters": "Hacker News discussion signal with 540 points and 275 comments. Treat it as an attention signal around multi agent systems; follow the original linked source before drawing conclusions.",
-      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 540 points and 275 comments.",
-      "technicalTakeaway": "Treat the discussion as a demand or attention marker around multi agent systems, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hacker News; 540 HN points; local score 0.71, cluster 17.",
-      "sourceExcerpt": "Hacker News discussion signal with 540 points and 275 comments.",
-      "citationUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "whyItMatters": "Hacker News discussion signal with 823 points and 415 comments. Treat it as an attention signal around training infrastructure; follow the original linked source before drawing conclusions.",
+      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 823 points and 415 comments.",
+      "technicalTakeaway": "Treat the discussion as a demand or attention marker around training infrastructure, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Hacker News; 823 HN points; local score 0.70, cluster 20.",
+      "sourceExcerpt": "Hacker News discussion signal with 823 points and 415 comments.",
+      "citationUrl": "https://github.com/QuixiAI/nvdriver",
       "contextQuality": "thin public context",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Adversarial AI Red Teaming and Infrastructure Hardening: Operational Playbook for Securing Modern AI Workloads + Video - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUdnA4cHd2X0dmQVphb3h2bGJHOENlY3p0Z1dDbXpfUVotWG4zRC15UUtCOFI2UTlyWWU0?oc=5",
-      "source": "Google News Fallback",
-      "category": "model_security",
-      "signal": "discovery",
-      "whyItMatters": "Adversarial AI Red Teaming and Infrastructure Hardening: Operational Playbook for Securing Modern AI Workloads + Video Howl.Link... Use it as discovery context for model security until a stronger public source confirms the details.",
-      "brief": "This is a fallback discovery item for model security. Adversarial AI Red Teaming and Infrastructure Hardening: Operational Playbook for Securing Modern AI Workloads + Video Howl.Link",
-      "technicalTakeaway": "The systems angle is model security; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Google News Fallback; 45 trust, 55 topical match, 94 recency; local score 0.54, cluster 20.",
-      "sourceExcerpt": "Adversarial AI Red Teaming and Infrastructure Hardening: Operational Playbook for Securing Modern AI Workloads + Video Howl.Link",
-      "citationUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUdnA4cHd2X0dmQVphb3h2bGJHOENlY3p0Z1dDbXpfUVotWG4zRC15UUtCOFI2UTlyWWU0?oc=5",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley｜AI Engineer - finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tMTk5ZG1aaXJDNjgtWTh5dXVScGQwWU50YUw4bzhUdElnd1ZWNzA5YXJjbUdpUndKSGQwbG91X0RUVWhYS0xwZ1ZpRUtfUUpHR2Rmb01IUHRqVDN5THVv?oc=5",
-      "source": "Google News Fallback",
-      "category": "multi_agent_systems",
-      "signal": "discovery",
-      "whyItMatters": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley｜AI Engineer finance.biggo.com... Use it as discovery context for multi agent systems until a stronger public source confirms the details.",
-      "brief": "This is a fallback discovery item for multi agent systems. Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley｜AI Engineer finance.biggo.com",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Google News Fallback; 45 trust, 50 topical match, 96 recency; local score 0.51, cluster 22.",
-      "sourceExcerpt": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley｜AI Engineer finance.biggo.com",
-      "citationUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tMTk5ZG1aaXJDNjgtWTh5dXVScGQwWU50YUw4bzhUdElnd1ZWNzA5YXJjbUdpUndKSGQwbG91X0RUVWhYS0xwZ1ZpRUtfUUpHR2Rmb01IUHRqVDN5THVv?oc=5",
-      "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "alexsergivan/kwant",
-    "url": "https://github.com/alexsergivan/kwant",
-    "source": "GitHub AI Systems Search",
-    "category": "developer_tools",
-    "summary": "alexsergivan/kwant is appearing as builder momentum, not as a verified product claim. Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "source": "Google AI Blog",
+    "category": "training_infrastructure",
+    "summary": "Google AI Blog surfaced this as a training infrastructure update. Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: alexsergivan/kwant is appearing as builder momentum, not as a verified product claim. Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines.",
-      "Why it matters: Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: builder signal for developer tools.",
-      "Evidence: GitHub AI Systems Search; 702 GitHub stars; local score 0.86, cluster 1."
+      "What happened: Google AI Blog surfaced this as a training infrastructure update. Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
+      "Why it matters: The systems angle is training infrastructure; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: primary-source item for training infrastructure.",
+      "Evidence: Google AI Blog; 94 trust, 70 topical match, 87 recency; local score 0.70, cluster 21."
     ]
   },
   "bookmark": {
-    "title": "alexsergivan/kwant",
-    "url": "https://github.com/alexsergivan/kwant",
+    "title": "openobserve/openobserve",
+    "url": "https://github.com/openobserve/openobserve",
     "source": "GitHub AI Systems Search",
     "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "alexsergivan/kwant is appearing as builder momentum, not as a verified product claim. Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines.",
+    "whyItMatters": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "openobserve/openobserve is appearing as builder momentum, not as a verified product claim. Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability.",
     "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 702 GitHub stars; local score 0.86, cluster 1.",
-    "sourceExcerpt": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines.",
-    "citationUrl": "https://github.com/alexsergivan/kwant",
+    "evidence": "GitHub AI Systems Search; 23,233 GitHub stars; local score 0.88, cluster 1.",
+    "sourceExcerpt": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability.",
+    "citationUrl": "https://github.com/openobserve/openobserve",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -163,8 +163,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 357
+      "selected": 3,
+      "elapsedMs": 336
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 423
+      "selected": 2,
+      "elapsedMs": 508
     },
     {
       "id": "google-research",
@@ -181,8 +181,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 0,
-      "elapsedMs": 532
+      "selected": 1,
+      "elapsedMs": 609
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 371
+      "elapsedMs": 148
     },
     {
       "id": "anthropic-sitemap",
@@ -199,8 +199,8 @@
       "type": "sitemap",
       "status": "ok",
       "fetched": 36,
-      "selected": 1,
-      "elapsedMs": 461
+      "selected": 2,
+      "elapsedMs": 423
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 541
+      "elapsedMs": 460
     },
     {
       "id": "huggingface-blog",
@@ -217,8 +217,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 0,
-      "elapsedMs": 397
+      "selected": 2,
+      "elapsedMs": 447
     },
     {
       "id": "mit-ai",
@@ -227,7 +227,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 318
+      "elapsedMs": 356
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 352
+      "elapsedMs": 308
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 636
+      "elapsedMs": 488
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 0,
-      "elapsedMs": 563
+      "elapsedMs": 519
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 558
+      "elapsedMs": 506
     },
     {
       "id": "nvidia-developer",
@@ -271,8 +271,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 0,
-      "elapsedMs": 844
+      "selected": 1,
+      "elapsedMs": 687
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 571
+      "elapsedMs": 574
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 502
+      "selected": 1,
+      "elapsedMs": 388
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 552
+      "elapsedMs": 507
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 575
+      "elapsedMs": 627
     },
     {
       "id": "databricks-blog",
@@ -316,8 +316,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 546
+      "selected": 1,
+      "elapsedMs": 415
     },
     {
       "id": "arxiv-ai-systems",
@@ -326,7 +326,7 @@
       "status": "ok",
       "fetched": 35,
       "selected": 0,
-      "elapsedMs": 1279
+      "elapsedMs": 1071
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1305
+      "elapsedMs": 1349
     },
     {
       "id": "github-ai-ml-blog",
@@ -343,35 +343,35 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 739
+      "selected": 1,
+      "elapsedMs": 652
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 22,
+      "fetched": 27,
       "selected": 2,
-      "elapsedMs": 840
+      "elapsedMs": 764
     },
     {
       "id": "google-news-fallback",
       "name": "Google News Fallback",
       "type": "google_news",
       "status": "ok",
-      "fetched": 16,
+      "fetched": 20,
       "selected": 4,
-      "elapsedMs": 912
+      "elapsedMs": 812
     }
   ],
   "stats": {
-    "fetched": 448,
-    "afterDedupe": 436,
-    "afterFreshness": 66,
-    "droppedStale": 370,
-    "selected": 11,
-    "clusters": 10,
+    "fetched": 457,
+    "afterDedupe": 443,
+    "afterFreshness": 100,
+    "droppedStale": 343,
+    "selected": 24,
+    "clusters": 21,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
