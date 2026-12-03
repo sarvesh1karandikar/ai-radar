@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T11:36:36.458Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:39:57.269Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "source": "NVIDIA Blog",
-      "category": "multi_agent_systems",
+      "category": "datacenter_power_compute",
       "signal": "primary",
-      "whyItMatters": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems,... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "NVIDIA Blog surfaced this as a multi agent systems update. Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "NVIDIA Blog; 88 trust, 100 topical match, 82 recency; local score 0.78, cluster 16.",
-      "sourceExcerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.",
-      "citationUrl": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "whyItMatters": "Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion... For systems readers, the useful lens is datacenter power compute: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "NVIDIA Blog surfaced this as a datacenter power compute update. In just one year, the U.S.",
+      "technicalTakeaway": "The systems angle is datacenter power compute; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "NVIDIA Blog; 88 trust, 85 topical match, 82 recency; local score 0.74, cluster 31.",
+      "sourceExcerpt": "In just one year, the U.S.",
+      "citationUrl": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-      "source": "Berkeley BAIR Blog",
-      "category": "multi_agent_systems",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "source": "Apple Machine Learning Research",
+      "category": "model_architecture_math",
       "signal": "primary",
-      "whyItMatters": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Berkeley BAIR Blog surfaced this as a multi agent systems update. We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did.",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Berkeley BAIR Blog; 82 trust, 100 topical match, 97 recency; local score 0.79, cluster 14.",
-      "sourceExcerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did.",
-      "citationUrl": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "whyItMatters": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. For systems readers, the useful lens is model architecture math: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "Apple Machine Learning Research surfaced this as a model architecture math update. As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical.",
+      "technicalTakeaway": "The systems angle is model architecture math; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Apple Machine Learning Research; 90 trust, 85 topical match, 84 recency; local score 0.75, cluster 26.",
+      "sourceExcerpt": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical.",
+      "citationUrl": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "cheaper-inference/OmniRoute",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "source": "GitHub AI Systems Search",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "http://arxiv.org/abs/2612.04336v1",
+      "source": "arXiv AI Systems Query",
+      "category": "multi_agent_systems",
+      "signal": "research",
+      "whyItMatters": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Bounded rationality proposes that humans think and act as best they can given limited cognitive resources.",
+      "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 78 recency; local score 0.76, cluster 21.",
+      "sourceExcerpt": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources.",
+      "citationUrl": "http://arxiv.org/abs/2612.04336v1",
+      "contextQuality": "source-grounded",
+      "readTime": "paper skim"
+    },
+    {
+      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
+      "url": "http://arxiv.org/abs/2612.04273v1",
+      "source": "arXiv AI Systems Query",
       "category": "inference_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek,... Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "cheaper-inference/OmniRoute is appearing as builder momentum, not as a verified product claim. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax.",
-      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 91,747 GitHub stars; local score 0.87, cluster 1.",
-      "sourceExcerpt": "Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax.",
-      "citationUrl": "https://github.com/cheaper-inference/OmniRoute",
+      "signal": "research",
+      "whyItMatters": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage... Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a inference systems lead from the research stream. We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates.",
+      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 78 recency; local score 0.76, cluster 23.",
+      "sourceExcerpt": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates.",
+      "citationUrl": "http://arxiv.org/abs/2612.04273v1",
       "contextQuality": "source-grounded",
-      "readTime": "3 min"
+      "readTime": "paper skim"
     },
     {
-      "title": "labring/FastGPT",
-      "url": "https://github.com/labring/FastGPT",
+      "title": "vstorm-co/agenticos",
+      "url": "https://github.com/vstorm-co/agenticos",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "labring/FastGPT is appearing as builder momentum, not as a verified product claim. FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems...",
+      "whyItMatters": "Open-source, self-hosted AI agent platform for your company's AI teammates. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "vstorm-co/agenticos is appearing as builder momentum, not as a verified product claim. Open-source, self-hosted AI agent platform for your company's AI teammates.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 30,135 GitHub stars; local score 0.87, cluster 2.",
-      "sourceExcerpt": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems...",
-      "citationUrl": "https://github.com/labring/FastGPT",
+      "evidence": "GitHub AI Systems Search; 964 GitHub stars; local score 0.87, cluster 1.",
+      "sourceExcerpt": "Open-source, self-hosted AI agent platform for your company's AI teammates.",
+      "citationUrl": "https://github.com/vstorm-co/agenticos",
       "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Frontier Red Team",
-      "url": "https://www.anthropic.com/research/team/frontier-red-team",
-      "source": "Anthropic",
-      "category": "model_security",
-      "signal": "primary",
-      "whyItMatters": "Official Anthropic page updated in the source sitemap. For systems readers, the useful lens is model security: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Anthropic surfaced this as a model security update. Official Anthropic page updated in the source sitemap.",
-      "technicalTakeaway": "The systems angle is model security; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Anthropic; 96 trust, 90 topical match, 84 recency; local score 0.73, cluster 17.",
-      "sourceExcerpt": "Official Anthropic page updated in the source sitemap.",
-      "citationUrl": "https://www.anthropic.com/research/team/frontier-red-team",
-      "contextQuality": "thin public context",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "yuan278501381/Tools3000",
-      "url": "https://github.com/yuan278501381/Tools3000",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "yuan278501381/Tools3000 is appearing as builder momentum, not as a verified product claim. Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder,...",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 260 GitHub stars; local score 0.85, cluster 4.",
-      "sourceExcerpt": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder,...",
-      "citationUrl": "https://github.com/yuan278501381/Tools3000",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "pipeshub-ai/pipeshub-ai",
-      "url": "https://github.com/pipeshub-ai/pipeshub-ai",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "The open-source context layer for AI agents and enterprise AI search. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "pipeshub-ai/pipeshub-ai is appearing as builder momentum, not as a verified product claim. The open-source context layer for AI agents and enterprise AI search.",
+      "whyItMatters": "The Super Game Agent — ship your first $100K game with AI. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "nexu-io/opengame is appearing as builder momentum, not as a verified product claim. The Super Game Agent — ship your first $100K game with AI.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 4,177 GitHub stars; local score 0.86, cluster 3.",
-      "sourceExcerpt": "The open-source context layer for AI agents and enterprise AI search.",
-      "citationUrl": "https://github.com/pipeshub-ai/pipeshub-ai",
+      "evidence": "GitHub AI Systems Search; 5,181 GitHub stars; local score 0.86, cluster 2.",
+      "sourceExcerpt": "The Super Game Agent — ship your first $100K game with AI.",
+      "citationUrl": "https://github.com/nexu-io/opengame",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "Hugging Face Blog",
+      "title": "jaywcjlove/awesome-swift-macos-apps",
+      "url": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+      "source": "GitHub AI Systems Search",
       "category": "developer_tools",
-      "signal": "primary",
-      "whyItMatters": "Harness Engineering Through Configuration: What VAKRA Taught CUGA... For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Hugging Face Blog surfaced this as a developer tools update. Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hugging Face Blog; 90 trust, 95 topical match, 79 recency; local score 0.71, cluster 18.",
-      "sourceExcerpt": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "citationUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "signal": "builder-signal",
+      "whyItMatters": "A curated collection of open-source macOS applications built with Swift... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "jaywcjlove/awesome-swift-macos-apps is appearing as builder momentum, not as a verified product claim. A curated collection of open-source macOS applications built with Swift",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "GitHub AI Systems Search; 1,834 GitHub stars; local score 0.84, cluster 4.",
+      "sourceExcerpt": "A curated collection of open-source macOS applications built with Swift",
+      "citationUrl": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
       "contextQuality": "thin public context",
+      "readTime": "3 min"
+    },
+    {
+      "title": "lidge-jun/opencodex",
+      "url": "https://github.com/lidge-jun/opencodex",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…)... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "lidge-jun/opencodex is appearing as builder momentum, not as a verified product claim. Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 18,868 GitHub stars; local score 0.85, cluster 3.",
+      "sourceExcerpt": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
+      "citationUrl": "https://github.com/lidge-jun/opencodex",
+      "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-    "source": "NVIDIA Blog",
+    "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+    "url": "http://arxiv.org/abs/2612.04336v1",
+    "source": "arXiv AI Systems Query",
     "category": "multi_agent_systems",
-    "summary": "NVIDIA Blog surfaced this as a multi agent systems update. Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "summary": "This paper is a multi agent systems lead from the research stream. Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: NVIDIA Blog surfaced this as a multi agent systems update. Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.",
-      "Why it matters: The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: primary-source item for multi agent systems.",
-      "Evidence: NVIDIA Blog; 88 trust, 100 topical match, 82 recency; local score 0.78, cluster 16."
+      "What happened: This paper is a multi agent systems lead from the research stream. Bounded rationality proposes that humans think and act as best they can given limited cognitive resources.",
+      "Why it matters: The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: research paper for multi agent systems.",
+      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 78 recency; local score 0.76, cluster 21."
     ]
   },
   "bookmark": {
-    "title": "cheaper-inference/OmniRoute",
-    "url": "https://github.com/cheaper-inference/OmniRoute",
+    "title": "vstorm-co/agenticos",
+    "url": "https://github.com/vstorm-co/agenticos",
     "source": "GitHub AI Systems Search",
-    "category": "inference_systems",
+    "category": "multi_agent_systems",
     "signal": "builder-signal",
-    "whyItMatters": "Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek,... Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "cheaper-inference/OmniRoute is appearing as builder momentum, not as a verified product claim. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax.",
-    "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 91,747 GitHub stars; local score 0.87, cluster 1.",
-    "sourceExcerpt": "Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax.",
-    "citationUrl": "https://github.com/cheaper-inference/OmniRoute",
+    "whyItMatters": "Open-source, self-hosted AI agent platform for your company's AI teammates. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "vstorm-co/agenticos is appearing as builder momentum, not as a verified product claim. Open-source, self-hosted AI agent platform for your company's AI teammates.",
+    "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+    "evidence": "GitHub AI Systems Search; 964 GitHub stars; local score 0.87, cluster 1.",
+    "sourceExcerpt": "Open-source, self-hosted AI agent platform for your company's AI teammates.",
+    "citationUrl": "https://github.com/vstorm-co/agenticos",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -163,8 +163,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 1,
-      "elapsedMs": 288
+      "selected": 4,
+      "elapsedMs": 205
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 2,
-      "elapsedMs": 224
+      "selected": 0,
+      "elapsedMs": 186
     },
     {
       "id": "google-research",
@@ -181,8 +181,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 1,
-      "elapsedMs": 624
+      "selected": 0,
+      "elapsedMs": 616
     },
     {
       "id": "apple-ml-research",
@@ -190,8 +190,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 251
+      "selected": 1,
+      "elapsedMs": 178
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 1,
-      "elapsedMs": 245
+      "elapsedMs": 286
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 771
+      "elapsedMs": 921
     },
     {
       "id": "huggingface-blog",
@@ -217,8 +217,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 4,
-      "elapsedMs": 354
+      "selected": 2,
+      "elapsedMs": 239
     },
     {
       "id": "mit-ai",
@@ -227,7 +227,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 333
+      "elapsedMs": 270
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 318
+      "elapsedMs": 257
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 1,
-      "elapsedMs": 521
+      "elapsedMs": 426
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 0,
-      "elapsedMs": 378
+      "elapsedMs": 287
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 4,
-      "elapsedMs": 382
+      "elapsedMs": 295
     },
     {
       "id": "nvidia-developer",
@@ -272,7 +272,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 1,
-      "elapsedMs": 570
+      "elapsedMs": 520
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 398
+      "elapsedMs": 343
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 1,
-      "elapsedMs": 486
+      "selected": 0,
+      "elapsedMs": 355
     },
     {
       "id": "azure-blog",
@@ -298,8 +298,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 530
+      "selected": 1,
+      "elapsedMs": 475
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 456
+      "elapsedMs": 315
     },
     {
       "id": "databricks-blog",
@@ -317,17 +317,16 @@
       "status": "ok",
       "fetched": 10,
       "selected": 3,
-      "elapsedMs": 499
+      "elapsedMs": 322
     },
     {
       "id": "arxiv-ai-systems",
       "name": "arXiv AI Systems Query",
       "type": "arxiv",
-      "status": "failed",
-      "fetched": 0,
-      "selected": 0,
-      "elapsedMs": 799,
-      "error": "HTTP 403 for https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.CL+OR+cat%3Acs.CR+OR+cat%3Acs.DC+OR+cat%3Astat.ML%29+AND+%28all%3Aagent+OR+all%3Ainference+OR+all%3Atraining+OR+all%3Asecurity+OR+all%3Atransformer+OR+all%3Aarchitecture+OR+all%3Adatacenter+OR+all%3AGPU%29&sortBy=submittedDate&sortOrder=descending&max_results=35"
+      "status": "ok",
+      "fetched": 35,
+      "selected": 4,
+      "elapsedMs": 1163
     },
     {
       "id": "github-ai-systems",
@@ -336,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 2042
+      "elapsedMs": 1799
     },
     {
       "id": "github-ai-ml-blog",
@@ -344,17 +343,17 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 2,
-      "elapsedMs": 628
+      "selected": 1,
+      "elapsedMs": 371
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 27,
-      "selected": 2,
-      "elapsedMs": 919
+      "fetched": 32,
+      "selected": 1,
+      "elapsedMs": 799
     },
     {
       "id": "google-news-fallback",
@@ -362,18 +361,18 @@
       "type": "google_news",
       "status": "ok",
       "fetched": 20,
-      "selected": 1,
-      "elapsedMs": 916
+      "selected": 0,
+      "elapsedMs": 638
     }
   ],
   "stats": {
-    "fetched": 422,
-    "afterDedupe": 402,
-    "afterFreshness": 150,
-    "droppedStale": 252,
+    "fetched": 462,
+    "afterDedupe": 439,
+    "afterFreshness": 188,
+    "droppedStale": 251,
     "selected": 28,
-    "clusters": 26,
-    "failures": 1,
+    "clusters": 28,
+    "failures": 0,
     "pipeline": "statistical_ml"
   }
 }
