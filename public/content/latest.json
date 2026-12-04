@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T15:39:57.269Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T21:23:20.185Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "&#8216;What Matters Is Doing It&#8217;: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "source": "NVIDIA Blog",
-      "category": "datacenter_power_compute",
+      "category": "training_infrastructure",
       "signal": "primary",
-      "whyItMatters": "Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion... For systems readers, the useful lens is datacenter power compute: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "NVIDIA Blog surfaced this as a datacenter power compute update. In just one year, the U.S.",
-      "technicalTakeaway": "The systems angle is datacenter power compute; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "NVIDIA Blog; 88 trust, 85 topical match, 82 recency; local score 0.74, cluster 31.",
-      "sourceExcerpt": "In just one year, the U.S.",
-      "citationUrl": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "whyItMatters": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super... For systems readers, the useful lens is training infrastructure: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "NVIDIA Blog surfaced this as a training infrastructure update. When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees...",
+      "technicalTakeaway": "The systems angle is training infrastructure; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "NVIDIA Blog; 88 trust, 90 topical match, 78 recency; local score 0.75, cluster 22.",
+      "sourceExcerpt": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees...",
+      "citationUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
-      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
-      "source": "Apple Machine Learning Research",
-      "category": "model_architecture_math",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "source": "Meta Engineering",
+      "category": "developer_tools",
       "signal": "primary",
-      "whyItMatters": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. For systems readers, the useful lens is model architecture math: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Apple Machine Learning Research surfaced this as a model architecture math update. As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical.",
-      "technicalTakeaway": "The systems angle is model architecture math; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Apple Machine Learning Research; 90 trust, 85 topical match, 84 recency; local score 0.75, cluster 26.",
-      "sourceExcerpt": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical.",
-      "citationUrl": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "whyItMatters": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to... For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "Meta Engineering surfaced this as a developer tools update. Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers.",
+      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Meta Engineering; 84 trust, 70 topical match, 97 recency; local score 0.72, cluster 35.",
+      "sourceExcerpt": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers.",
+      "citationUrl": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-      "url": "http://arxiv.org/abs/2612.04336v1",
+      "title": "Learning to Learn Experiential Knowledge",
+      "url": "http://arxiv.org/abs/2612.06319v1",
+      "source": "arXiv AI Systems Query",
+      "category": "training_infrastructure",
+      "signal": "research",
+      "whyItMatters": "Language models remain limited at improving across a stream of tasks by learning from experience. Read it as a research lead for training infrastructure, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a training infrastructure lead from the research stream. Language models remain limited at improving across a stream of tasks by learning from experience.",
+      "technicalTakeaway": "The systems angle is training infrastructure; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 73 recency; local score 0.75, cluster 18.",
+      "sourceExcerpt": "Language models remain limited at improving across a stream of tasks by learning from experience.",
+      "citationUrl": "http://arxiv.org/abs/2612.06319v1",
+      "contextQuality": "source-grounded",
+      "readTime": "paper skim"
+    },
+    {
+      "title": "Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of Service Compositions",
+      "url": "http://arxiv.org/abs/2612.06197v1",
       "source": "arXiv AI Systems Query",
       "category": "multi_agent_systems",
       "signal": "research",
-      "whyItMatters": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. Bounded rationality proposes that humans think and act as best they can given limited cognitive resources.",
+      "whyItMatters": "Service providers commonly need to bound performance goals, such as the probability that tail latency will stay below... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Service providers commonly need to bound performance goals, such as the probability that tail latency will stay below a threshold.",
       "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 78 recency; local score 0.76, cluster 21.",
-      "sourceExcerpt": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources.",
-      "citationUrl": "http://arxiv.org/abs/2612.04336v1",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 72 recency; local score 0.75, cluster 21.",
+      "sourceExcerpt": "Service providers commonly need to bound performance goals, such as the probability that tail latency will stay below a threshold.",
+      "citationUrl": "http://arxiv.org/abs/2612.06197v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "PRiCE: A Two-Expert Hybrid Model for Outage Forecasting over Sensor Networks",
-      "url": "http://arxiv.org/abs/2612.04273v1",
-      "source": "arXiv AI Systems Query",
-      "category": "inference_systems",
-      "signal": "research",
-      "whyItMatters": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage... Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a inference systems lead from the research stream. We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates.",
-      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 78 recency; local score 0.76, cluster 23.",
-      "sourceExcerpt": "We study weather-induced power outage forecasting as inference over a heterogeneous sensor network, in which spatially distributed outage sensors aggregate customer interruptions and a separate meteorological sensor network supplies weather covariates.",
-      "citationUrl": "http://arxiv.org/abs/2612.04273v1",
-      "contextQuality": "source-grounded",
-      "readTime": "paper skim"
-    },
-    {
-      "title": "vstorm-co/agenticos",
-      "url": "https://github.com/vstorm-co/agenticos",
+      "title": "kortix-ai/CompanyOS",
+      "url": "https://github.com/kortix-ai/CompanyOS",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "Open-source, self-hosted AI agent platform for your company's AI teammates. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "vstorm-co/agenticos is appearing as builder momentum, not as a verified product claim. Open-source, self-hosted AI agent platform for your company's AI teammates.",
+      "whyItMatters": "Kortix CompanyOS – the open-source operating system for the AI-native company. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "kortix-ai/CompanyOS is appearing as builder momentum, not as a verified product claim. Kortix CompanyOS – the open-source operating system for the AI-native company.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 964 GitHub stars; local score 0.87, cluster 1.",
-      "sourceExcerpt": "Open-source, self-hosted AI agent platform for your company's AI teammates.",
-      "citationUrl": "https://github.com/vstorm-co/agenticos",
+      "evidence": "GitHub AI Systems Search; 20,859 GitHub stars; local score 0.85, cluster 1.",
+      "sourceExcerpt": "Kortix CompanyOS – the open-source operating system for the AI-native company.",
+      "citationUrl": "https://github.com/kortix-ai/CompanyOS",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "The Super Game Agent — ship your first $100K game with AI. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "nexu-io/opengame is appearing as builder momentum, not as a verified product claim. The Super Game Agent — ship your first $100K game with AI.",
+      "whyItMatters": "The design vocabulary for your coding agent. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "pbakaus/impeccable is appearing as builder momentum, not as a verified product claim. The design vocabulary for your coding agent.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 5,181 GitHub stars; local score 0.86, cluster 2.",
-      "sourceExcerpt": "The Super Game Agent — ship your first $100K game with AI.",
-      "citationUrl": "https://github.com/nexu-io/opengame",
+      "evidence": "GitHub AI Systems Search; 122,022 GitHub stars; local score 0.83, cluster 4.",
+      "sourceExcerpt": "The design vocabulary for your coding agent.",
+      "citationUrl": "https://github.com/pbakaus/impeccable",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "jaywcjlove/awesome-swift-macos-apps",
-      "url": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+      "title": "strelov1/freehire",
+      "url": "https://github.com/strelov1/freehire",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "A curated collection of open-source macOS applications built with Swift... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "jaywcjlove/awesome-swift-macos-apps is appearing as builder momentum, not as a verified product claim. A curated collection of open-source macOS applications built with Swift",
+      "whyItMatters": "freehire — the open-source search engine for job seekers... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "strelov1/freehire is appearing as builder momentum, not as a verified product claim. freehire — the open-source search engine for job seekers",
       "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "GitHub AI Systems Search; 1,834 GitHub stars; local score 0.84, cluster 4.",
-      "sourceExcerpt": "A curated collection of open-source macOS applications built with Swift",
-      "citationUrl": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+      "evidence": "GitHub AI Systems Search; 3,858 GitHub stars; local score 0.83, cluster 3.",
+      "sourceExcerpt": "freehire — the open-source search engine for job seekers",
+      "citationUrl": "https://github.com/strelov1/freehire",
       "contextQuality": "thin public context",
       "readTime": "3 min"
     },
     {
-      "title": "lidge-jun/opencodex",
-      "url": "https://github.com/lidge-jun/opencodex",
+      "title": "Dicklesworthstone/franken_whisper",
+      "url": "https://github.com/Dicklesworthstone/franken_whisper",
       "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
+      "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…)... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "lidge-jun/opencodex is appearing as builder momentum, not as a verified product claim. Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 18,868 GitHub stars; local score 0.85, cluster 3.",
-      "sourceExcerpt": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code",
-      "citationUrl": "https://github.com/lidge-jun/opencodex",
+      "whyItMatters": "Agent-first Rust ASR stack built on a real in-process pure-Rust Whisper engine (no FFI, no Python, no subprocess),... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "Dicklesworthstone/franken_whisper is appearing as builder momentum, not as a verified product claim. Agent-first Rust ASR stack built on a real in-process pure-Rust Whisper engine (no FFI, no Python, no subprocess), with adaptive Bayesian routing across whisper.cpp/insanely-fast-whisper/diarization backends, real-time NDJSON streaming, DTW word timestamps, SQLite run history, and a...",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 98 GitHub stars; local score 0.81, cluster 8.",
+      "sourceExcerpt": "Agent-first Rust ASR stack built on a real in-process pure-Rust Whisper engine (no FFI, no Python, no subprocess), with adaptive Bayesian routing across whisper.cpp/insanely-fast-whisper/diarization backends, real-time NDJSON streaming, DTW word timestamps, SQLite run history, and a...",
+      "citationUrl": "https://github.com/Dicklesworthstone/franken_whisper",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-    "url": "http://arxiv.org/abs/2612.04336v1",
-    "source": "arXiv AI Systems Query",
-    "category": "multi_agent_systems",
-    "summary": "This paper is a multi agent systems lead from the research stream. Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "source": "NVIDIA Blog",
+    "category": "training_infrastructure",
+    "summary": "NVIDIA Blog surfaced this as a training infrastructure update. When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees... It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: This paper is a multi agent systems lead from the research stream. Bounded rationality proposes that humans think and act as best they can given limited cognitive resources.",
-      "Why it matters: The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: research paper for multi agent systems.",
-      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 78 recency; local score 0.76, cluster 21."
+      "What happened: NVIDIA Blog surfaced this as a training infrastructure update. When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees...",
+      "Why it matters: The systems angle is training infrastructure; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: primary-source item for training infrastructure.",
+      "Evidence: NVIDIA Blog; 88 trust, 90 topical match, 78 recency; local score 0.75, cluster 22."
     ]
   },
   "bookmark": {
-    "title": "vstorm-co/agenticos",
-    "url": "https://github.com/vstorm-co/agenticos",
+    "title": "kortix-ai/CompanyOS",
+    "url": "https://github.com/kortix-ai/CompanyOS",
     "source": "GitHub AI Systems Search",
     "category": "multi_agent_systems",
     "signal": "builder-signal",
-    "whyItMatters": "Open-source, self-hosted AI agent platform for your company's AI teammates. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "vstorm-co/agenticos is appearing as builder momentum, not as a verified product claim. Open-source, self-hosted AI agent platform for your company's AI teammates.",
+    "whyItMatters": "Kortix CompanyOS – the open-source operating system for the AI-native company. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "kortix-ai/CompanyOS is appearing as builder momentum, not as a verified product claim. Kortix CompanyOS – the open-source operating system for the AI-native company.",
     "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 964 GitHub stars; local score 0.87, cluster 1.",
-    "sourceExcerpt": "Open-source, self-hosted AI agent platform for your company's AI teammates.",
-    "citationUrl": "https://github.com/vstorm-co/agenticos",
+    "evidence": "GitHub AI Systems Search; 20,859 GitHub stars; local score 0.85, cluster 1.",
+    "sourceExcerpt": "Kortix CompanyOS – the open-source operating system for the AI-native company.",
+    "citationUrl": "https://github.com/kortix-ai/CompanyOS",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -163,8 +163,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 4,
-      "elapsedMs": 205
+      "selected": 1,
+      "elapsedMs": 242
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 186
+      "selected": 1,
+      "elapsedMs": 242
     },
     {
       "id": "google-research",
@@ -181,8 +181,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 0,
-      "elapsedMs": 616
+      "selected": 1,
+      "elapsedMs": 508
     },
     {
       "id": "apple-ml-research",
@@ -190,8 +190,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 178
+      "selected": 3,
+      "elapsedMs": 267
     },
     {
       "id": "anthropic-sitemap",
@@ -199,8 +199,8 @@
       "type": "sitemap",
       "status": "ok",
       "fetched": 36,
-      "selected": 1,
-      "elapsedMs": 286
+      "selected": 0,
+      "elapsedMs": 228
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 921
+      "elapsedMs": 446
     },
     {
       "id": "huggingface-blog",
@@ -217,8 +217,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 2,
-      "elapsedMs": 239
+      "selected": 0,
+      "elapsedMs": 333
     },
     {
       "id": "mit-ai",
@@ -227,7 +227,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 270
+      "elapsedMs": 354
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 257
+      "elapsedMs": 413
     },
     {
       "id": "bair-blog",
@@ -244,8 +244,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 426
+      "selected": 0,
+      "elapsedMs": 635
     },
     {
       "id": "meta-engineering",
@@ -253,8 +253,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 9,
-      "selected": 0,
-      "elapsedMs": 287
+      "selected": 1,
+      "elapsedMs": 391
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 4,
-      "elapsedMs": 295
+      "elapsedMs": 637
     },
     {
       "id": "nvidia-developer",
@@ -271,8 +271,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 1,
-      "elapsedMs": 520
+      "selected": 2,
+      "elapsedMs": 766
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 343
+      "elapsedMs": 554
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 355
+      "selected": 1,
+      "elapsedMs": 706
     },
     {
       "id": "azure-blog",
@@ -298,8 +298,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 475
+      "selected": 0,
+      "elapsedMs": 662
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 315
+      "elapsedMs": 655
     },
     {
       "id": "databricks-blog",
@@ -317,7 +317,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 3,
-      "elapsedMs": 322
+      "elapsedMs": 738
     },
     {
       "id": "arxiv-ai-systems",
@@ -326,7 +326,7 @@
       "status": "ok",
       "fetched": 35,
       "selected": 4,
-      "elapsedMs": 1163
+      "elapsedMs": 1552
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1799
+      "elapsedMs": 1747
     },
     {
       "id": "github-ai-ml-blog",
@@ -343,17 +343,17 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 371
+      "selected": 0,
+      "elapsedMs": 909
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 32,
-      "selected": 1,
-      "elapsedMs": 799
+      "fetched": 35,
+      "selected": 2,
+      "elapsedMs": 1049
     },
     {
       "id": "google-news-fallback",
@@ -361,17 +361,17 @@
       "type": "google_news",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 638
+      "selected": 1,
+      "elapsedMs": 1102
     }
   ],
   "stats": {
-    "fetched": 462,
-    "afterDedupe": 439,
-    "afterFreshness": 188,
-    "droppedStale": 251,
+    "fetched": 465,
+    "afterDedupe": 444,
+    "afterFreshness": 171,
+    "droppedStale": 273,
     "selected": 28,
-    "clusters": 28,
+    "clusters": 26,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
