@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T21:06:41.677Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T02:48:21.795Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "source": "Berkeley BAIR Blog",
-      "category": "multi_agent_systems",
-      "signal": "primary",
-      "whyItMatters": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Berkeley BAIR Blog surfaced this as a multi agent systems update. Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Berkeley BAIR Blog; 82 trust, 100 topical match, 62 recency; local score 0.73, cluster 15.",
-      "sourceExcerpt": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
-      "citationUrl": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
-      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
-      "source": "Apple Machine Learning Research",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "source": "AWS Machine Learning Blog",
       "category": "inference_systems",
       "signal": "primary",
-      "whyItMatters": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for... For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Apple Machine Learning Research surfaced this as a inference systems update. We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch.",
+      "whyItMatters": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific... For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "AWS Machine Learning Blog surfaced this as a inference systems update. These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning.",
       "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Apple Machine Learning Research; 90 trust, 70 topical match, 53 recency; local score 0.65, cluster 17.",
-      "sourceExcerpt": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch.",
-      "citationUrl": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "evidence": "AWS Machine Learning Blog; 82 trust, 93 topical match, 89 recency; local score 0.76, cluster 18.",
+      "sourceExcerpt": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning.",
+      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 64,614 GitHub stars; local score 0.87, cluster 1.",
-      "sourceExcerpt": "The fastest, litest AI Gateway.",
-      "citationUrl": "https://github.com/BerriAI/litellm",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "category": "multi_agent_systems",
+      "signal": "primary",
+      "whyItMatters": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "AWS Machine Learning Blog surfaced this as a multi agent systems update. Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway.",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "AWS Machine Learning Blog; 82 trust, 98 topical match, 89 recency; local score 0.78, cluster 16.",
+      "sourceExcerpt": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway.",
+      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "NYLLON-SOFTWARE/SignuDoc",
-      "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+      "title": "ffroliva/gflow-cli",
+      "url": "https://github.com/ffroliva/gflow-cli",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "Open-source document signature platform. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "NYLLON-SOFTWARE/SignuDoc is appearing as builder momentum, not as a verified product claim. Open-source document signature platform.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "GitHub AI Systems Search; 4,130 GitHub stars; local score 0.84, cluster 2.",
-      "sourceExcerpt": "Open-source document signature platform.",
-      "citationUrl": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
-      "contextQuality": "thin public context",
+      "whyItMatters": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "ffroliva/gflow-cli is appearing as builder momentum, not as a verified product claim. MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 1,698 GitHub stars; local score 0.88, cluster 1.",
+      "sourceExcerpt": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.",
+      "citationUrl": "https://github.com/ffroliva/gflow-cli",
+      "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "AleksNeStu/ai-real-estate-assistant",
-      "url": "https://github.com/AleksNeStu/ai-real-estate-assistant",
+      "title": "maximhq/bifrost",
+      "url": "https://github.com/maximhq/bifrost",
       "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
+      "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI +... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "AleksNeStu/ai-real-estate-assistant is appearing as builder momentum, not as a verified product claim. Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 332 GitHub stars; local score 0.84, cluster 3.",
-      "sourceExcerpt": "Open-source AI real estate assistant: RAG + vector search over your own listings, 17 LLM providers, FastAPI + Next.js.",
-      "citationUrl": "https://github.com/AleksNeStu/ai-real-estate-assistant",
+      "whyItMatters": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "maximhq/bifrost is appearing as builder momentum, not as a verified product claim. Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 10,270 GitHub stars; local score 0.86, cluster 2.",
+      "sourceExcerpt": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway.",
+      "citationUrl": "https://github.com/maximhq/bifrost",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "category": "inference_systems",
+      "signal": "primary",
+      "whyItMatters": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and... For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "AWS Machine Learning Blog surfaced this as a inference systems update. Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client.",
+      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "AWS Machine Learning Blog; 82 trust, 87 topical match, 89 recency; local score 0.74, cluster 21.",
+      "sourceExcerpt": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client.",
+      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "drtikov/microbrainsforagents",
-      "url": "https://github.com/drtikov/microbrainsforagents",
+      "title": "googleapis/python-genai",
+      "url": "https://github.com/googleapis/python-genai",
       "source": "GitHub AI Systems Search",
-      "category": "multi_agent_systems",
+      "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "Deterministic sub-2ms safety gate, tool router & runtime hypervisor (pure stdlib + Rust/WASM) for AI coding agents (Claude... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "drtikov/microbrainsforagents is appearing as builder momentum, not as a verified product claim. Deterministic sub-2ms safety gate, tool router & runtime hypervisor (pure stdlib + Rust/WASM) for AI coding agents (Claude Code, Codex, MCP), robotics & NVIDIA Isaac (GPU CBF, nvblox ESDF, ROS 2, Unitree, per-env AoI), and 12...",
-      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 57 GitHub stars; local score 0.83, cluster 6.",
-      "sourceExcerpt": "Deterministic sub-2ms safety gate, tool router & runtime hypervisor (pure stdlib + Rust/WASM) for AI coding agents (Claude Code, Codex, MCP), robotics & NVIDIA Isaac (GPU CBF, nvblox ESDF, ROS 2, Unitree, per-env AoI), and 12...",
-      "citationUrl": "https://github.com/drtikov/microbrainsforagents",
+      "whyItMatters": "Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "googleapis/python-genai is appearing as builder momentum, not as a verified product claim. Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 4,132 GitHub stars; local score 0.85, cluster 3.",
+      "sourceExcerpt": "Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications.",
+      "citationUrl": "https://github.com/googleapis/python-genai",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "source": "Hacker News",
+      "title": "marin-community/marin",
+      "url": "https://github.com/marin-community/marin",
+      "source": "GitHub AI Systems Search",
       "category": "developer_tools",
-      "signal": "community-signal",
-      "whyItMatters": "Hacker News discussion signal with 623 points and 237 comments. Treat it as an attention signal around developer tools; follow the original linked source before drawing conclusions.",
-      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 623 points and 237 comments.",
-      "technicalTakeaway": "Treat the discussion as a demand or attention marker around developer tools, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hacker News; 623 HN points; local score 0.75, cluster 13.",
-      "sourceExcerpt": "Hacker News discussion signal with 623 points and 237 comments.",
-      "citationUrl": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "signal": "builder-signal",
+      "whyItMatters": "Open-source framework for the research and development of foundation models. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "marin-community/marin is appearing as builder momentum, not as a verified product claim. Open-source framework for the research and development of foundation models.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "GitHub AI Systems Search; 4,233 GitHub stars; local score 0.84, cluster 6.",
+      "sourceExcerpt": "Open-source framework for the research and development of foundation models.",
+      "citationUrl": "https://github.com/marin-community/marin",
       "contextQuality": "thin public context",
       "readTime": "3 min"
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "source": "Hacker News",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "source": "Meta Engineering",
       "category": "multi_agent_systems",
-      "signal": "community-signal",
-      "whyItMatters": "Hacker News discussion signal with 508 points and 158 comments. Treat it as an attention signal around multi agent systems; follow the original linked source before drawing conclusions.",
-      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 508 points and 158 comments.",
-      "technicalTakeaway": "Treat the discussion as a demand or attention marker around multi agent systems, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hacker News; 508 HN points; local score 0.68, cluster 13.",
-      "sourceExcerpt": "Hacker News discussion signal with 508 points and 158 comments.",
-      "citationUrl": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "contextQuality": "thin public context",
+      "signal": "primary",
+      "whyItMatters": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "Meta Engineering surfaced this as a multi agent systems update. We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet.",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Meta Engineering; 84 trust, 77 topical match, 90 recency; local score 0.72, cluster 23.",
+      "sourceExcerpt": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet.",
+      "citationUrl": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "Fantastic ML Discoveries and Where to Find Them",
-    "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-    "source": "Berkeley BAIR Blog",
-    "category": "multi_agent_systems",
-    "summary": "Berkeley BAIR Blog surfaced this as a multi agent systems update. Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+    "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+    "source": "AWS Machine Learning Blog",
+    "category": "inference_systems",
+    "summary": "AWS Machine Learning Blog surfaced this as a inference systems update. These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: Berkeley BAIR Blog surfaced this as a multi agent systems update. Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science.",
-      "Why it matters: The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: primary-source item for multi agent systems.",
-      "Evidence: Berkeley BAIR Blog; 82 trust, 100 topical match, 62 recency; local score 0.73, cluster 15."
+      "What happened: AWS Machine Learning Blog surfaced this as a inference systems update. These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning.",
+      "Why it matters: The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: primary-source item for inference systems.",
+      "Evidence: AWS Machine Learning Blog; 82 trust, 93 topical match, 89 recency; local score 0.76, cluster 18."
     ]
   },
   "bookmark": {
-    "title": "BerriAI/litellm",
-    "url": "https://github.com/BerriAI/litellm",
+    "title": "ffroliva/gflow-cli",
+    "url": "https://github.com/ffroliva/gflow-cli",
     "source": "GitHub AI Systems Search",
     "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
+    "whyItMatters": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "ffroliva/gflow-cli is appearing as builder momentum, not as a verified product claim. MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.",
     "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 64,614 GitHub stars; local score 0.87, cluster 1.",
-    "sourceExcerpt": "The fastest, litest AI Gateway.",
-    "citationUrl": "https://github.com/BerriAI/litellm",
+    "evidence": "GitHub AI Systems Search; 1,698 GitHub stars; local score 0.88, cluster 1.",
+    "sourceExcerpt": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal.",
+    "citationUrl": "https://github.com/ffroliva/gflow-cli",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -164,7 +164,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 216
+      "elapsedMs": 230
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 194
+      "selected": 1,
+      "elapsedMs": 259
     },
     {
       "id": "google-research",
@@ -182,7 +182,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 531
+      "elapsedMs": 380
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 1,
-      "elapsedMs": 186
+      "elapsedMs": 117
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 312
+      "elapsedMs": 222
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 261
+      "elapsedMs": 385
     },
     {
       "id": "huggingface-blog",
@@ -217,8 +217,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 0,
-      "elapsedMs": 300
+      "selected": 1,
+      "elapsedMs": 299
     },
     {
       "id": "mit-ai",
@@ -227,7 +227,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 234
+      "elapsedMs": 346
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 280
+      "elapsedMs": 359
     },
     {
       "id": "bair-blog",
@@ -244,8 +244,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 501
+      "selected": 0,
+      "elapsedMs": 661
     },
     {
       "id": "meta-engineering",
@@ -253,8 +253,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 9,
-      "selected": 0,
-      "elapsedMs": 340
+      "selected": 2,
+      "elapsedMs": 400
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 437
+      "elapsedMs": 707
     },
     {
       "id": "nvidia-developer",
@@ -272,7 +272,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 600
+      "elapsedMs": 549
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 468
+      "elapsedMs": 435
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 534
+      "selected": 4,
+      "elapsedMs": 532
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 516
+      "elapsedMs": 462
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 506
+      "elapsedMs": 484
     },
     {
       "id": "databricks-blog",
@@ -316,8 +316,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 581
+      "selected": 2,
+      "elapsedMs": 533
     },
     {
       "id": "arxiv-ai-systems",
@@ -326,7 +326,7 @@
       "status": "ok",
       "fetched": 35,
       "selected": 0,
-      "elapsedMs": 1548
+      "elapsedMs": 1147
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1602
+      "elapsedMs": 1324
     },
     {
       "id": "github-ai-ml-blog",
@@ -343,17 +343,17 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 658
+      "selected": 1,
+      "elapsedMs": 786
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 24,
+      "fetched": 28,
       "selected": 2,
-      "elapsedMs": 774
+      "elapsedMs": 861
     },
     {
       "id": "google-news-fallback",
@@ -362,16 +362,16 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 885
+      "elapsedMs": 925
     }
   ],
   "stats": {
-    "fetched": 454,
-    "afterDedupe": 432,
-    "afterFreshness": 78,
-    "droppedStale": 354,
-    "selected": 12,
-    "clusters": 11,
+    "fetched": 458,
+    "afterDedupe": 436,
+    "afterFreshness": 109,
+    "droppedStale": 327,
+    "selected": 22,
+    "clusters": 21,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
