@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T23:55:48.778Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T03:57:46.798Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "source": "AWS Machine Learning Blog",
-      "category": "inference_systems",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "category": "multi_agent_systems",
       "signal": "primary",
-      "whyItMatters": "World models demand real-time inference, making latency a product constraint. For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a inference systems update. World models demand real-time inference, making latency a product constraint.",
-      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 85 topical match, 98 recency; local score 0.75, cluster 17.",
-      "sourceExcerpt": "World models demand real-time inference, making latency a product constraint.",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "whyItMatters": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "OpenAI News surfaced this as a multi agent systems update. Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "OpenAI News; 98 trust, 80 topical match, 88 recency; local score 0.74, cluster 28.",
+      "sourceExcerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "citationUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face Blog",
-      "category": "developer_tools",
+      "title": "Multi Agent Governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "source": "Anthropic",
+      "category": "multi_agent_systems",
       "signal": "primary",
-      "whyItMatters": "SPECTER3: Embeddings for scientific search and patent retrieval... For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Hugging Face Blog surfaced this as a developer tools update. SPECTER3: Embeddings for scientific search and patent retrieval",
-      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hugging Face Blog; 90 trust, 95 topical match, 96 recency; local score 0.74, cluster 25.",
-      "sourceExcerpt": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "citationUrl": "https://huggingface.co/blog/allenai/specter3",
+      "whyItMatters": "Official Anthropic page updated in the source sitemap. For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "Anthropic surfaced this as a multi agent systems update. Official Anthropic page updated in the source sitemap.",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Anthropic; 96 trust, 90 topical match, 90 recency; local score 0.74, cluster 29.",
+      "sourceExcerpt": "Official Anthropic page updated in the source sitemap.",
+      "citationUrl": "https://www.anthropic.com/research/multi-agent-governance",
       "contextQuality": "thin public context",
       "readTime": "3 min"
     },
     {
-      "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
-      "url": "http://arxiv.org/abs/2612.11614v1",
+      "title": "Replacing QKV with a Comparison Operator",
+      "url": "http://arxiv.org/abs/2612.14672v1",
       "source": "arXiv AI Systems Query",
-      "category": "multi_agent_systems",
+      "category": "inference_systems",
       "signal": "research",
-      "whyItMatters": "Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading.",
-      "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 69 recency; local score 0.74, cluster 24.",
-      "sourceExcerpt": "Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading.",
-      "citationUrl": "http://arxiv.org/abs/2612.11614v1",
+      "whyItMatters": "Query-key-value (QKV) attention is the default primitive for modeling interacting entities. Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a inference systems lead from the research stream. Query-key-value (QKV) attention is the default primitive for modeling interacting entities.",
+      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 81 recency; local score 0.77, cluster 20.",
+      "sourceExcerpt": "Query-key-value (QKV) attention is the default primitive for modeling interacting entities.",
+      "citationUrl": "http://arxiv.org/abs/2612.14672v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
-      "url": "http://arxiv.org/abs/2612.11674v1",
+      "title": "CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation",
+      "url": "http://arxiv.org/abs/2612.14653v1",
       "source": "arXiv AI Systems Query",
       "category": "multi_agent_systems",
       "signal": "research",
-      "whyItMatters": "In agentic LLM serving, most prefills append new tokens to a long, mostly cached context. Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. In agentic LLM serving, most prefills append new tokens to a long, mostly cached context.",
+      "whyItMatters": "Crowd simulation is crucial for evacuation planning and public safety management. Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Crowd simulation is crucial for evacuation planning and public safety management.",
       "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 70 recency; local score 0.75, cluster 20.",
-      "sourceExcerpt": "In agentic LLM serving, most prefills append new tokens to a long, mostly cached context.",
-      "citationUrl": "http://arxiv.org/abs/2612.11674v1",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 81 recency; local score 0.77, cluster 22.",
+      "sourceExcerpt": "Crowd simulation is crucial for evacuation planning and public safety management.",
+      "citationUrl": "http://arxiv.org/abs/2612.14653v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
+      "title": "NVIDIA/TensorRT-LLM",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
       "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
+      "category": "inference_systems",
       "signal": "builder-signal",
-      "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 64,766 GitHub stars; local score 0.87, cluster 1.",
-      "sourceExcerpt": "The fastest, litest AI Gateway.",
-      "citationUrl": "https://github.com/BerriAI/litellm",
+      "whyItMatters": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art... Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "NVIDIA/TensorRT-LLM is appearing as builder momentum, not as a verified product claim. TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
+      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 15,234 GitHub stars; local score 0.87, cluster 1.",
+      "sourceExcerpt": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
+      "citationUrl": "https://github.com/NVIDIA/TensorRT-LLM",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "cheaper-inference/OmniRoute",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "source": "GitHub AI Systems Search",
-      "category": "inference_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "cheaper-inference/OmniRoute is appearing as builder momentum, not as a verified product claim. ~11.8B free tokens a month.",
-      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 93,013 GitHub stars; local score 0.86, cluster 2.",
-      "sourceExcerpt": "~11.8B free tokens a month.",
-      "citationUrl": "https://github.com/cheaper-inference/OmniRoute",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "a2ui-project/a2ui",
-      "url": "https://github.com/a2ui-project/a2ui",
+      "title": "ModelEngine-Group/nexent",
+      "url": "https://github.com/ModelEngine-Group/nexent",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular,... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "a2ui-project/a2ui is appearing as builder momentum, not as a verified product claim. Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "whyItMatters": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills,... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "ModelEngine-Group/nexent is appearing as builder momentum, not as a verified product claim. Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 19,549 GitHub stars; local score 0.84, cluster 6.",
-      "sourceExcerpt": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
-      "citationUrl": "https://github.com/a2ui-project/a2ui",
+      "evidence": "GitHub AI Systems Search; 6,364 GitHub stars; local score 0.85, cluster 2.",
+      "sourceExcerpt": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes.",
+      "citationUrl": "https://github.com/ModelEngine-Group/nexent",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "huggingface/transformers",
-      "url": "https://github.com/huggingface/transformers",
+      "title": "OpenDCAI/GameFactory-3A",
+      "url": "https://github.com/OpenDCAI/GameFactory-3A",
       "source": "GitHub AI Systems Search",
-      "category": "inference_systems",
+      "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for... Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "huggingface/transformers is appearing as builder momentum, not as a verified product claim. 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 169,762 GitHub stars; local score 0.84, cluster 3.",
-      "sourceExcerpt": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-      "citationUrl": "https://github.com/huggingface/transformers",
+      "whyItMatters": "A comprehensive open-source 3A game-generation skill and asset framework. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "OpenDCAI/GameFactory-3A is appearing as builder momentum, not as a verified product claim. A comprehensive open-source 3A game-generation skill and asset framework.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "GitHub AI Systems Search; 1,787 GitHub stars; local score 0.84, cluster 5.",
+      "sourceExcerpt": "A comprehensive open-source 3A game-generation skill and asset framework.",
+      "citationUrl": "https://github.com/OpenDCAI/GameFactory-3A",
+      "contextQuality": "thin public context",
+      "readTime": "3 min"
+    },
+    {
+      "title": "toki-plus/AB-Video-Deduplicator",
+      "url": "https://github.com/toki-plus/AB-Video-Deduplicator",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "AB Video Processor is a Python desktop app for mixing frames from two videos and comparing FFmpeg encoding... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "toki-plus/AB-Video-Deduplicator is appearing as builder momentum, not as a verified product claim. AB Video Processor is a Python desktop app for mixing frames from two videos and comparing FFmpeg encoding and hardware acceleration settings.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 361 GitHub stars; local score 0.84, cluster 6.",
+      "sourceExcerpt": "AB Video Processor is a Python desktop app for mixing frames from two videos and comparing FFmpeg encoding and hardware acceleration settings.",
+      "citationUrl": "https://github.com/toki-plus/AB-Video-Deduplicator",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
-    "url": "http://arxiv.org/abs/2612.11614v1",
+    "title": "Replacing QKV with a Comparison Operator",
+    "url": "http://arxiv.org/abs/2612.14672v1",
     "source": "arXiv AI Systems Query",
-    "category": "multi_agent_systems",
-    "summary": "This paper is a multi agent systems lead from the research stream. Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "category": "inference_systems",
+    "summary": "This paper is a inference systems lead from the research stream. Query-key-value (QKV) attention is the default primitive for modeling interacting entities. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: This paper is a multi agent systems lead from the research stream. Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading.",
-      "Why it matters: The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: research paper for multi agent systems.",
-      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 69 recency; local score 0.74, cluster 24."
+      "What happened: This paper is a inference systems lead from the research stream. Query-key-value (QKV) attention is the default primitive for modeling interacting entities.",
+      "Why it matters: The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: research paper for inference systems.",
+      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 81 recency; local score 0.77, cluster 20."
     ]
   },
   "bookmark": {
-    "title": "BerriAI/litellm",
-    "url": "https://github.com/BerriAI/litellm",
+    "title": "NVIDIA/TensorRT-LLM",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM",
     "source": "GitHub AI Systems Search",
-    "category": "developer_tools",
+    "category": "inference_systems",
     "signal": "builder-signal",
-    "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
-    "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 64,766 GitHub stars; local score 0.87, cluster 1.",
-    "sourceExcerpt": "The fastest, litest AI Gateway.",
-    "citationUrl": "https://github.com/BerriAI/litellm",
+    "whyItMatters": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art... Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "NVIDIA/TensorRT-LLM is appearing as builder momentum, not as a verified product claim. TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
+    "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+    "evidence": "GitHub AI Systems Search; 15,234 GitHub stars; local score 0.87, cluster 1.",
+    "sourceExcerpt": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
+    "citationUrl": "https://github.com/NVIDIA/TensorRT-LLM",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -163,8 +163,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 1,
-      "elapsedMs": 234
+      "selected": 2,
+      "elapsedMs": 416
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 1,
-      "elapsedMs": 352
+      "selected": 2,
+      "elapsedMs": 414
     },
     {
       "id": "google-research",
@@ -181,8 +181,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 1,
-      "elapsedMs": 771
+      "selected": 0,
+      "elapsedMs": 676
     },
     {
       "id": "apple-ml-research",
@@ -190,8 +190,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 272
+      "selected": 1,
+      "elapsedMs": 333
     },
     {
       "id": "anthropic-sitemap",
@@ -199,8 +199,8 @@
       "type": "sitemap",
       "status": "ok",
       "fetched": 36,
-      "selected": 0,
-      "elapsedMs": 364
+      "selected": 1,
+      "elapsedMs": 359
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 481
+      "elapsedMs": 665
     },
     {
       "id": "huggingface-blog",
@@ -218,7 +218,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 1,
-      "elapsedMs": 343
+      "elapsedMs": 436
     },
     {
       "id": "mit-ai",
@@ -226,8 +226,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 1,
-      "elapsedMs": 308
+      "selected": 0,
+      "elapsedMs": 395
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 324
+      "elapsedMs": 455
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 657
+      "elapsedMs": 513
     },
     {
       "id": "meta-engineering",
@@ -253,8 +253,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 9,
-      "selected": 2,
-      "elapsedMs": 407
+      "selected": 1,
+      "elapsedMs": 466
     },
     {
       "id": "nvidia-blog",
@@ -262,8 +262,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 1,
-      "elapsedMs": 459
+      "selected": 0,
+      "elapsedMs": 523
     },
     {
       "id": "nvidia-developer",
@@ -271,8 +271,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 2,
-      "elapsedMs": 687
+      "selected": 1,
+      "elapsedMs": 720
     },
     {
       "id": "cloudflare-ai",
@@ -280,8 +280,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 0,
-      "elapsedMs": 530
+      "selected": 1,
+      "elapsedMs": 334
     },
     {
       "id": "aws-ml",
@@ -290,7 +290,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 604
+      "elapsedMs": 537
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 578
+      "elapsedMs": 554
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 704
+      "elapsedMs": 693
     },
     {
       "id": "databricks-blog",
@@ -316,8 +316,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 3,
-      "elapsedMs": 721
+      "selected": 1,
+      "elapsedMs": 515
     },
     {
       "id": "arxiv-ai-systems",
@@ -326,7 +326,7 @@
       "status": "ok",
       "fetched": 35,
       "selected": 4,
-      "elapsedMs": 1593
+      "elapsedMs": 1155
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1858
+      "elapsedMs": 1325
     },
     {
       "id": "github-ai-ml-blog",
@@ -343,17 +343,17 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 2,
-      "elapsedMs": 847
+      "selected": 4,
+      "elapsedMs": 686
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 31,
+      "fetched": 29,
       "selected": 1,
-      "elapsedMs": 1032
+      "elapsedMs": 791
     },
     {
       "id": "google-news-fallback",
@@ -362,14 +362,14 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 1137
+      "elapsedMs": 811
     }
   ],
   "stats": {
-    "fetched": 461,
-    "afterDedupe": 437,
-    "afterFreshness": 166,
-    "droppedStale": 271,
+    "fetched": 459,
+    "afterDedupe": 432,
+    "afterFreshness": 164,
+    "droppedStale": 268,
     "selected": 28,
     "clusters": 28,
     "failures": 0,
