@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T03:57:46.798Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:25:18.201Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI News",
-      "category": "multi_agent_systems",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "source": "AWS Machine Learning Blog",
+      "category": "developer_tools",
       "signal": "primary",
-      "whyItMatters": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "OpenAI News surfaced this as a multi agent systems update. Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "OpenAI News; 98 trust, 80 topical match, 88 recency; local score 0.74, cluster 28.",
-      "sourceExcerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "citationUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "whyItMatters": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "AWS Machine Learning Blog surfaced this as a developer tools update. Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context.",
+      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "AWS Machine Learning Blog; 82 trust, 75 topical match, 88 recency; local score 0.71, cluster 38.",
+      "sourceExcerpt": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context.",
+      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Multi Agent Governance",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "source": "Anthropic",
-      "category": "multi_agent_systems",
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+      "source": "Apple Machine Learning Research",
+      "category": "inference_systems",
       "signal": "primary",
-      "whyItMatters": "Official Anthropic page updated in the source sitemap. For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Anthropic surfaced this as a multi agent systems update. Official Anthropic page updated in the source sitemap.",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Anthropic; 96 trust, 90 topical match, 90 recency; local score 0.74, cluster 29.",
-      "sourceExcerpt": "Official Anthropic page updated in the source sitemap.",
-      "citationUrl": "https://www.anthropic.com/research/multi-agent-governance",
-      "contextQuality": "thin public context",
+      "whyItMatters": "Small language models rarely run production decisions because they trail large models without fine-tuning. For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "Apple Machine Learning Research surfaced this as a inference systems update. Small language models rarely run production decisions because they trail large models without fine-tuning.",
+      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Apple Machine Learning Research; 90 trust, 77 topical match, 68 recency; local score 0.70, cluster 42.",
+      "sourceExcerpt": "Small language models rarely run production decisions because they trail large models without fine-tuning.",
+      "citationUrl": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+      "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Replacing QKV with a Comparison Operator",
-      "url": "http://arxiv.org/abs/2612.14672v1",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "url": "http://arxiv.org/abs/2612.17319v1",
       "source": "arXiv AI Systems Query",
-      "category": "inference_systems",
+      "category": "training_infrastructure",
       "signal": "research",
-      "whyItMatters": "Query-key-value (QKV) attention is the default primitive for modeling interacting entities. Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a inference systems lead from the research stream. Query-key-value (QKV) attention is the default primitive for modeling interacting entities.",
-      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 81 recency; local score 0.77, cluster 20.",
-      "sourceExcerpt": "Query-key-value (QKV) attention is the default primitive for modeling interacting entities.",
-      "citationUrl": "http://arxiv.org/abs/2612.14672v1",
+      "whyItMatters": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy... Read it as a research lead for training infrastructure, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a training infrastructure lead from the research stream. On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task.",
+      "technicalTakeaway": "The systems angle is training infrastructure; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 88 recency; local score 0.78, cluster 15.",
+      "sourceExcerpt": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task.",
+      "citationUrl": "http://arxiv.org/abs/2612.17319v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "CrowdSPH: A Learnable Weakly Compressible SPH Model for Dense Crowd Simulation",
-      "url": "http://arxiv.org/abs/2612.14653v1",
+      "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+      "url": "http://arxiv.org/abs/2612.17185v1",
       "source": "arXiv AI Systems Query",
       "category": "multi_agent_systems",
       "signal": "research",
-      "whyItMatters": "Crowd simulation is crucial for evacuation planning and public safety management. Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. Crowd simulation is crucial for evacuation planning and public safety management.",
+      "whyItMatters": "End-of-turn detectors decide when a caller has finished speaking. Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. End-of-turn detectors decide when a caller has finished speaking.",
       "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 81 recency; local score 0.77, cluster 22.",
-      "sourceExcerpt": "Crowd simulation is crucial for evacuation planning and public safety management.",
-      "citationUrl": "http://arxiv.org/abs/2612.14653v1",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 87 recency; local score 0.78, cluster 20.",
+      "sourceExcerpt": "End-of-turn detectors decide when a caller has finished speaking.",
+      "citationUrl": "http://arxiv.org/abs/2612.17185v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "NVIDIA/TensorRT-LLM",
-      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
       "source": "GitHub AI Systems Search",
-      "category": "inference_systems",
+      "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art... Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "NVIDIA/TensorRT-LLM is appearing as builder momentum, not as a verified product claim. TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
-      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 15,234 GitHub stars; local score 0.87, cluster 1.",
-      "sourceExcerpt": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
-      "citationUrl": "https://github.com/NVIDIA/TensorRT-LLM",
+      "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 64,940 GitHub stars; local score 0.87, cluster 1.",
+      "sourceExcerpt": "The fastest, litest AI Gateway.",
+      "citationUrl": "https://github.com/BerriAI/litellm",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "ModelEngine-Group/nexent",
-      "url": "https://github.com/ModelEngine-Group/nexent",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills,... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "ModelEngine-Group/nexent is appearing as builder momentum, not as a verified product claim. Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes.",
+      "whyItMatters": "The Super Game Agent — ship your first $100K game with AI. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "nexu-io/opengame is appearing as builder momentum, not as a verified product claim. The Super Game Agent — ship your first $100K game with AI.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 6,364 GitHub stars; local score 0.85, cluster 2.",
-      "sourceExcerpt": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes.",
-      "citationUrl": "https://github.com/ModelEngine-Group/nexent",
+      "evidence": "GitHub AI Systems Search; 6,639 GitHub stars; local score 0.86, cluster 2.",
+      "sourceExcerpt": "The Super Game Agent — ship your first $100K game with AI.",
+      "citationUrl": "https://github.com/nexu-io/opengame",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "OpenDCAI/GameFactory-3A",
-      "url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "title": "presenton/presenton",
+      "url": "https://github.com/presenton/presenton",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "A comprehensive open-source 3A game-generation skill and asset framework. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "OpenDCAI/GameFactory-3A is appearing as builder momentum, not as a verified product claim. A comprehensive open-source 3A game-generation skill and asset framework.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "GitHub AI Systems Search; 1,787 GitHub stars; local score 0.84, cluster 5.",
-      "sourceExcerpt": "A comprehensive open-source 3A game-generation skill and asset framework.",
-      "citationUrl": "https://github.com/OpenDCAI/GameFactory-3A",
-      "contextQuality": "thin public context",
+      "whyItMatters": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "presenton/presenton is appearing as builder momentum, not as a verified product claim. Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 12,249 GitHub stars; local score 0.85, cluster 4.",
+      "sourceExcerpt": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
+      "citationUrl": "https://github.com/presenton/presenton",
+      "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "toki-plus/AB-Video-Deduplicator",
-      "url": "https://github.com/toki-plus/AB-Video-Deduplicator",
+      "title": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
       "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
+      "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "AB Video Processor is a Python desktop app for mixing frames from two videos and comparing FFmpeg encoding... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "toki-plus/AB-Video-Deduplicator is appearing as builder momentum, not as a verified product claim. AB Video Processor is a Python desktop app for mixing frames from two videos and comparing FFmpeg encoding and hardware acceleration settings.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 361 GitHub stars; local score 0.84, cluster 6.",
-      "sourceExcerpt": "AB Video Processor is a Python desktop app for mixing frames from two videos and comparing FFmpeg encoding and hardware acceleration settings.",
-      "citationUrl": "https://github.com/toki-plus/AB-Video-Deduplicator",
+      "whyItMatters": "Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "ruvnet/ruflo is appearing as builder momentum, not as a verified product claim. 🌊 The original agent harness.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 84,064 GitHub stars; local score 0.86, cluster 3.",
+      "sourceExcerpt": "🌊 The original agent harness.",
+      "citationUrl": "https://github.com/ruvnet/ruflo",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "Replacing QKV with a Comparison Operator",
-    "url": "http://arxiv.org/abs/2612.14672v1",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "url": "http://arxiv.org/abs/2612.17319v1",
     "source": "arXiv AI Systems Query",
-    "category": "inference_systems",
-    "summary": "This paper is a inference systems lead from the research stream. Query-key-value (QKV) attention is the default primitive for modeling interacting entities. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "category": "training_infrastructure",
+    "summary": "This paper is a training infrastructure lead from the research stream. On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: This paper is a inference systems lead from the research stream. Query-key-value (QKV) attention is the default primitive for modeling interacting entities.",
-      "Why it matters: The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: research paper for inference systems.",
-      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 81 recency; local score 0.77, cluster 20."
+      "What happened: This paper is a training infrastructure lead from the research stream. On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task.",
+      "Why it matters: The systems angle is training infrastructure; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: research paper for training infrastructure.",
+      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 88 recency; local score 0.78, cluster 15."
     ]
   },
   "bookmark": {
-    "title": "NVIDIA/TensorRT-LLM",
-    "url": "https://github.com/NVIDIA/TensorRT-LLM",
+    "title": "BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm",
     "source": "GitHub AI Systems Search",
-    "category": "inference_systems",
+    "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art... Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "NVIDIA/TensorRT-LLM is appearing as builder momentum, not as a verified product claim. TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
-    "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 15,234 GitHub stars; local score 0.87, cluster 1.",
-    "sourceExcerpt": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs.",
-    "citationUrl": "https://github.com/NVIDIA/TensorRT-LLM",
+    "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
+    "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+    "evidence": "GitHub AI Systems Search; 64,940 GitHub stars; local score 0.87, cluster 1.",
+    "sourceExcerpt": "The fastest, litest AI Gateway.",
+    "citationUrl": "https://github.com/BerriAI/litellm",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -163,8 +163,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 2,
-      "elapsedMs": 416
+      "selected": 1,
+      "elapsedMs": 235
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 2,
-      "elapsedMs": 414
+      "selected": 3,
+      "elapsedMs": 330
     },
     {
       "id": "google-research",
@@ -182,7 +182,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 676
+      "elapsedMs": 315
     },
     {
       "id": "apple-ml-research",
@@ -190,8 +190,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 333
+      "selected": 3,
+      "elapsedMs": 133
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 1,
-      "elapsedMs": 359
+      "elapsedMs": 414
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 665
+      "elapsedMs": 434
     },
     {
       "id": "huggingface-blog",
@@ -218,7 +218,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 1,
-      "elapsedMs": 436
+      "elapsedMs": 374
     },
     {
       "id": "mit-ai",
@@ -226,8 +226,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 0,
-      "elapsedMs": 395
+      "selected": 1,
+      "elapsedMs": 236
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 455
+      "elapsedMs": 298
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 513
+      "elapsedMs": 515
     },
     {
       "id": "meta-engineering",
@@ -253,8 +253,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 9,
-      "selected": 1,
-      "elapsedMs": 466
+      "selected": 0,
+      "elapsedMs": 450
     },
     {
       "id": "nvidia-blog",
@@ -262,8 +262,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 0,
-      "elapsedMs": 523
+      "selected": 1,
+      "elapsedMs": 440
     },
     {
       "id": "nvidia-developer",
@@ -271,8 +271,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 1,
-      "elapsedMs": 720
+      "selected": 0,
+      "elapsedMs": 718
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 1,
-      "elapsedMs": 334
+      "elapsedMs": 485
     },
     {
       "id": "aws-ml",
@@ -290,7 +290,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 537
+      "elapsedMs": 528
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 554
+      "elapsedMs": 562
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 693
+      "elapsedMs": 479
     },
     {
       "id": "databricks-blog",
@@ -317,7 +317,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 1,
-      "elapsedMs": 515
+      "elapsedMs": 536
     },
     {
       "id": "arxiv-ai-systems",
@@ -326,7 +326,7 @@
       "status": "ok",
       "fetched": 35,
       "selected": 4,
-      "elapsedMs": 1155
+      "elapsedMs": 1259
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1325
+      "elapsedMs": 1604
     },
     {
       "id": "github-ai-ml-blog",
@@ -343,17 +343,17 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 4,
-      "elapsedMs": 686
+      "selected": 2,
+      "elapsedMs": 676
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 29,
+      "fetched": 25,
       "selected": 1,
-      "elapsedMs": 791
+      "elapsedMs": 719
     },
     {
       "id": "google-news-fallback",
@@ -362,14 +362,14 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 811
+      "elapsedMs": 910
     }
   ],
   "stats": {
-    "fetched": 459,
-    "afterDedupe": 432,
-    "afterFreshness": 164,
-    "droppedStale": 268,
+    "fetched": 455,
+    "afterDedupe": 429,
+    "afterFreshness": 175,
+    "droppedStale": 254,
     "selected": 28,
     "clusters": 28,
     "failures": 0,
