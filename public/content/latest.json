@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T05:05:13.145Z",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T04:08:52.154Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "source": "Cloudflare AI",
-      "category": "inference_systems",
-      "signal": "primary",
-      "whyItMatters": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44%... For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Cloudflare AI surfaced this as a inference systems update. We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code.",
-      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Cloudflare AI; 78 trust, 65 topical match, 59 recency; local score 0.61, cluster 24.",
-      "sourceExcerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code.",
-      "citationUrl": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Bosch and Databricks: Shaping the intelligent manufacturing value chain",
-      "url": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-      "source": "Databricks Blog",
-      "category": "developer_tools",
-      "signal": "primary",
-      "whyItMatters": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle... For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Databricks Blog surfaced this as a developer tools update. Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
-      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Databricks Blog; 78 trust, 75 topical match, 62 recency; local score 0.58, cluster 25.",
-      "sourceExcerpt": "Manufacturers have invested heavily in data platforms, AI, and governance to tackle...",
-      "citationUrl": "https://www.databricks.com/blog/bosch-and-databricks-shaping-intelligent-manufacturing-value-chain",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Natively-AI-assistant/natively-cluely-ai-assistant",
-      "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+      "title": "EvanLi/Github-Ranking",
+      "url": "https://github.com/EvanLi/Github-Ranking",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "Natively: AI meeting assistant, interview copilot and note taker. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "Natively-AI-assistant/natively-cluely-ai-assistant is appearing as builder momentum, not as a verified product claim. Natively: AI meeting assistant, interview copilot and note taker.",
+      "whyItMatters": ":star:Github Ranking:star: Github stars and forks ranking list. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "EvanLi/Github-Ranking is appearing as builder momentum, not as a verified product claim. :star:Github Ranking:star: Github stars and forks ranking list.",
       "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 3,517 GitHub stars; local score 0.89, cluster 1.",
-      "sourceExcerpt": "Natively: AI meeting assistant, interview copilot and note taker.",
-      "citationUrl": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+      "evidence": "GitHub AI Systems Search; 13,363 GitHub stars; local score 0.86, cluster 1.",
+      "sourceExcerpt": ":star:Github Ranking:star: Github stars and forks ranking list.",
+      "citationUrl": "https://github.com/EvanLi/Github-Ranking",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "openobserve/openobserve",
-      "url": "https://github.com/openobserve/openobserve",
+      "title": "electerm/electerm",
+      "url": "https://github.com/electerm/electerm",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "openobserve/openobserve is appearing as builder momentum, not as a verified product claim. Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability.",
+      "whyItMatters": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "electerm/electerm is appearing as builder momentum, not as a verified product claim. Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
       "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 23,401 GitHub stars; local score 0.88, cluster 2.",
-      "sourceExcerpt": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability.",
-      "citationUrl": "https://github.com/openobserve/openobserve",
+      "evidence": "GitHub AI Systems Search; 15,851 GitHub stars; local score 0.85, cluster 2.",
+      "sourceExcerpt": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+      "citationUrl": "https://github.com/electerm/electerm",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "source": "AWS Machine Learning Blog",
+      "title": "V1ki/dsh-plugin-subscriptions",
+      "url": "https://github.com/V1ki/dsh-plugin-subscriptions",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "V1ki/dsh-plugin-subscriptions is appearing as builder momentum, not as a verified product claim. Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 673 GitHub stars; local score 0.84, cluster 3.",
+      "sourceExcerpt": "Use ChatGPT (Codex), Claude, and Grok (X Premium) subscriptions as DeepSeek Harness LLM providers — OAuth login in the web UI, no API keys",
+      "citationUrl": "https://github.com/V1ki/dsh-plugin-subscriptions",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "open-pencil/open-pencil",
+      "url": "https://github.com/open-pencil/open-pencil",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "AI-native design editor. Open-source Figma alternative. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "open-pencil/open-pencil is appearing as builder momentum, not as a verified product claim. AI-native design editor.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "GitHub AI Systems Search; 10,688 GitHub stars; local score 0.84, cluster 4.",
+      "sourceExcerpt": "AI-native design editor.",
+      "citationUrl": "https://github.com/open-pencil/open-pencil",
+      "contextQuality": "thin public context",
+      "readTime": "3 min"
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News",
       "category": "multi_agent_systems",
-      "signal": "primary",
-      "whyItMatters": "Claude Managed Agents for Amazon Bedrock is now in preview. For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a multi agent systems update. Claude Managed Agents for Amazon Bedrock is now in preview.",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 45 topical match, 62 recency; local score 0.58, cluster 26.",
-      "sourceExcerpt": "Claude Managed Agents for Amazon Bedrock is now in preview.",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "contextQuality": "source-grounded",
+      "signal": "community-signal",
+      "whyItMatters": "Hacker News discussion signal with 92 points and 60 comments. Treat it as an attention signal around multi agent systems; follow the original linked source before drawing conclusions.",
+      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 92 points and 60 comments.",
+      "technicalTakeaway": "Treat the discussion as a demand or attention marker around multi agent systems, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Hacker News; 92 HN points; local score 0.68, cluster 17.",
+      "sourceExcerpt": "Hacker News discussion signal with 92 points and 60 comments.",
+      "citationUrl": "https://www.air.security/blog-posts/ai-hulud",
+      "contextQuality": "thin public context",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "chrisryugj/korean-law-mcp",
-      "url": "https://github.com/chrisryugj/korean-law-mcp",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "chrisryugj/korean-law-mcp is appearing as builder momentum, not as a verified product claim. ⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 2,993 GitHub stars; local score 0.87, cluster 4.",
-      "sourceExcerpt": "⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버.",
-      "citationUrl": "https://github.com/chrisryugj/korean-law-mcp",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "source": "GitHub AI Systems Search",
+      "title": "iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference - Pandaily",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajd3OWlLa2JKeXAtOGxWMVJVY1hMX1Q1SHkxTDJPNTlaYnVIbl9CYTctWkM0Y3RIclIwb2JZU2hnZGk4OVNQcUFLU0FlSzZKd2lraklVdVJrdDRCbmkyeHRCdV82TXhIbXMwaHYzdmlrQlJBVVcydmxGdUV3dFVrQg?oc=5",
+      "source": "Google News Fallback",
       "category": "multi_agent_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "future-agi/future-agi is appearing as builder momentum, not as a verified product claim. Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
-      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 2,504 GitHub stars; local score 0.88, cluster 3.",
-      "sourceExcerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
-      "citationUrl": "https://github.com/future-agi/future-agi",
+      "signal": "discovery",
+      "whyItMatters": "iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference Pandaily... Use it as discovery context for multi agent systems until a stronger public source confirms the details.",
+      "brief": "This is a fallback discovery item for multi agent systems. iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference Pandaily",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Google News Fallback; 45 trust, 55 topical match, 98 recency; local score 0.54, cluster 18.",
+      "sourceExcerpt": "iSoftStone and Huawei Launch First Agent Appliance Built on MindAgent at Ascend Conference Pandaily",
+      "citationUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajd3OWlLa2JKeXAtOGxWMVJVY1hMX1Q1SHkxTDJPNTlaYnVIbl9CYTctWkM0Y3RIclIwb2JZU2hnZGk4OVNQcUFLU0FlSzZKd2lraklVdVJrdDRCbmkyeHRCdV82TXhIbXMwaHYzdmlrQlJBVVcydmxGdUV3dFVrQg?oc=5",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "source": "Hacker News",
-      "category": "developer_tools",
-      "signal": "community-signal",
-      "whyItMatters": "Hacker News discussion signal with 991 points and 183 comments. Treat it as an attention signal around developer tools; follow the original linked source before drawing conclusions.",
-      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 991 points and 183 comments.",
-      "technicalTakeaway": "Treat the discussion as a demand or attention marker around developer tools, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hacker News; 991 HN points; local score 0.68, cluster 23.",
-      "sourceExcerpt": "Hacker News discussion signal with 991 points and 183 comments.",
-      "citationUrl": "https://openface.co/",
+      "title": "Closing the AI Agent ROI Gap: Workflows Over Hype, Tool Sandboxing, and Hardened Autonomy + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hY0UxVHBucVFjdnVmbGU2TjFnbGpVOFo3TDkyQ19CRE9TSUI1RHRIVzRHaEF6RFN2RHlz?oc=5",
+      "source": "Google News Fallback",
+      "category": "multi_agent_systems",
+      "signal": "discovery",
+      "whyItMatters": "Closing the AI Agent ROI Gap: Workflows Over Hype, Tool Sandboxing, and Hardened Autonomy + Video Howl.Link... Use it as discovery context for multi agent systems until a stronger public source confirms the details.",
+      "brief": "This is a fallback discovery item for multi agent systems. Closing the AI Agent ROI Gap: Workflows Over Hype, Tool Sandboxing, and Hardened Autonomy + Video Howl.Link",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Google News Fallback; 45 trust, 50 topical match, 94 recency; local score 0.52, cluster 20.",
+      "sourceExcerpt": "Closing the AI Agent ROI Gap: Workflows Over Hype, Tool Sandboxing, and Hardened Autonomy + Video Howl.Link",
+      "citationUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hY0UxVHBucVFjdnVmbGU2TjFnbGpVOFo3TDkyQ19CRE9TSUI1RHRIVzRHaEF6RFN2RHlz?oc=5",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "AI agents emerge as next tech ecosystem, fuelling partnership scramble - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLU9RTDlKM2VTTXVWN2p4bjVWbWliUEJBbU1selNhX3dHbEpvc01mLVpGdm1aOG83YkM0R3NmUkZJekxXYmZVTERkMktHc0FNbndacGVHTDVWUjJTbGxYRVFHeHYyVHRUS3Q3OWlyUmJ2aVpETkM4WndJVXJ6WlR5TWEyNVJFaERPc0ZPY2UxTnZ2Q05xQXZmZm8xc09ONFR1aXFDV2U5ZkhaVVJ4c2dwNTFn?oc=5",
+      "source": "Google News Fallback",
+      "category": "multi_agent_systems",
+      "signal": "discovery",
+      "whyItMatters": "AI agents emerge as next tech ecosystem, fuelling partnership scramble 디지털투데이... Use it as discovery context for multi agent systems until a stronger public source confirms the details.",
+      "brief": "This is a fallback discovery item for multi agent systems. AI agents emerge as next tech ecosystem, fuelling partnership scramble 디지털투데이",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Google News Fallback; 45 trust, 55 topical match, 94 recency; local score 0.52, cluster 19.",
+      "sourceExcerpt": "AI agents emerge as next tech ecosystem, fuelling partnership scramble 디지털투데이",
+      "citationUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLU9RTDlKM2VTTXVWN2p4bjVWbWliUEJBbU1selNhX3dHbEpvc01mLVpGdm1aOG83YkM0R3NmUkZJekxXYmZVTERkMktHc0FNbndacGVHTDVWUjJTbGxYRVFHeHYyVHRUS3Q3OWlyUmJ2aVpETkM4WndJVXJ6WlR5TWEyNVJFaERPc0ZPY2UxTnZ2Q05xQXZmZm8xc09ONFR1aXFDV2U5ZkhaVVJ4c2dwNTFn?oc=5",
       "contextQuality": "thin public context",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-    "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "source": "Cloudflare AI",
-    "category": "inference_systems",
-    "summary": "Cloudflare AI surfaced this as a inference systems update. We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "title": "EvanLi/Github-Ranking",
+    "url": "https://github.com/EvanLi/Github-Ranking",
+    "source": "GitHub AI Systems Search",
+    "category": "developer_tools",
+    "summary": "EvanLi/Github-Ranking is appearing as builder momentum, not as a verified product claim. :star:Github Ranking:star: Github stars and forks ranking list. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: Cloudflare AI surfaced this as a inference systems update. We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code.",
-      "Why it matters: The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: primary-source item for inference systems.",
-      "Evidence: Cloudflare AI; 78 trust, 65 topical match, 59 recency; local score 0.61, cluster 24."
+      "What happened: EvanLi/Github-Ranking is appearing as builder momentum, not as a verified product claim. :star:Github Ranking:star: Github stars and forks ranking list.",
+      "Why it matters: Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: builder signal for developer tools.",
+      "Evidence: GitHub AI Systems Search; 13,363 GitHub stars; local score 0.86, cluster 1."
     ]
   },
   "bookmark": {
-    "title": "Natively-AI-assistant/natively-cluely-ai-assistant",
-    "url": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+    "title": "EvanLi/Github-Ranking",
+    "url": "https://github.com/EvanLi/Github-Ranking",
     "source": "GitHub AI Systems Search",
     "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "Natively: AI meeting assistant, interview copilot and note taker. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "Natively-AI-assistant/natively-cluely-ai-assistant is appearing as builder momentum, not as a verified product claim. Natively: AI meeting assistant, interview copilot and note taker.",
+    "whyItMatters": ":star:Github Ranking:star: Github stars and forks ranking list. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "EvanLi/Github-Ranking is appearing as builder momentum, not as a verified product claim. :star:Github Ranking:star: Github stars and forks ranking list.",
     "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 3,517 GitHub stars; local score 0.89, cluster 1.",
-    "sourceExcerpt": "Natively: AI meeting assistant, interview copilot and note taker.",
-    "citationUrl": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant",
+    "evidence": "GitHub AI Systems Search; 13,363 GitHub stars; local score 0.86, cluster 1.",
+    "sourceExcerpt": ":star:Github Ranking:star: Github stars and forks ranking list.",
+    "citationUrl": "https://github.com/EvanLi/Github-Ranking",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -164,7 +164,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 290
+      "elapsedMs": 319
     },
     {
       "id": "google-ai",
@@ -173,7 +173,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 162
+      "elapsedMs": 190
     },
     {
       "id": "google-research",
@@ -182,7 +182,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 515
+      "elapsedMs": 443
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 333
+      "elapsedMs": 317
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 277
+      "elapsedMs": 260
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 586
+      "elapsedMs": 470
     },
     {
       "id": "huggingface-blog",
@@ -218,7 +218,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 461
+      "elapsedMs": 463
     },
     {
       "id": "mit-ai",
@@ -227,7 +227,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 405
+      "elapsedMs": 432
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 436
+      "elapsedMs": 517
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 557
+      "elapsedMs": 748
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 0,
-      "elapsedMs": 518
+      "elapsedMs": 551
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 514
+      "elapsedMs": 675
     },
     {
       "id": "nvidia-developer",
@@ -272,7 +272,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 717
+      "elapsedMs": 792
     },
     {
       "id": "cloudflare-ai",
@@ -280,8 +280,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 1,
-      "elapsedMs": 563
+      "selected": 0,
+      "elapsedMs": 694
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 1,
-      "elapsedMs": 741
+      "selected": 0,
+      "elapsedMs": 811
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 584
+      "elapsedMs": 955
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 610
+      "elapsedMs": 819
     },
     {
       "id": "databricks-blog",
@@ -316,17 +316,18 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 3,
-      "elapsedMs": 657
+      "selected": 0,
+      "elapsedMs": 839
     },
     {
       "id": "arxiv-ai-systems",
       "name": "arXiv AI Systems Query",
       "type": "arxiv",
-      "status": "ok",
-      "fetched": 35,
+      "status": "failed",
+      "fetched": 0,
       "selected": 0,
-      "elapsedMs": 1419
+      "elapsedMs": 15701,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +336,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1424
+      "elapsedMs": 1659
     },
     {
       "id": "github-ai-ml-blog",
@@ -344,16 +345,16 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 919
+      "elapsedMs": 940
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 29,
+      "fetched": 21,
       "selected": 2,
-      "elapsedMs": 898
+      "elapsedMs": 1198
     },
     {
       "id": "google-news-fallback",
@@ -362,17 +363,17 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 978
+      "elapsedMs": 1211
     }
   ],
   "stats": {
-    "fetched": 459,
-    "afterDedupe": 436,
-    "afterFreshness": 83,
-    "droppedStale": 353,
-    "selected": 15,
-    "clusters": 14,
-    "failures": 0,
+    "fetched": 416,
+    "afterDedupe": 394,
+    "afterFreshness": 70,
+    "droppedStale": 324,
+    "selected": 10,
+    "clusters": 9,
+    "failures": 1,
     "pipeline": "statistical_ml"
   }
 }
