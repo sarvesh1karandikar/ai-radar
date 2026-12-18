@@ -1,158 +1,158 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T18:13:43.087Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:59:17.865Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "source": "AWS Machine Learning Blog",
-      "category": "multi_agent_systems",
-      "signal": "primary",
-      "whyItMatters": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a multi agent systems update. Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed.",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 100 topical match, 77 recency; local score 0.76, cluster 19.",
-      "sourceExcerpt": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed.",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-      "source": "AWS Machine Learning Blog",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "source": "NVIDIA Developer Blog",
       "category": "inference_systems",
       "signal": "primary",
-      "whyItMatters": "Serving a large model across GPU nodes exposes the network on every token. For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a inference systems update. Serving a large model across GPU nodes exposes the network on every token.",
-      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 80 topical match, 98 recency; local score 0.74, cluster 27.",
-      "sourceExcerpt": "Serving a large model across GPU nodes exposes the network on every token.",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "whyItMatters": "[object Object]... For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "NVIDIA Developer Blog surfaced this as a inference systems update. Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "NVIDIA Developer Blog; 86 trust, 90 topical match, 99 recency; local score 0.73, cluster 27.",
+      "sourceExcerpt": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "citationUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "contextQuality": "thin public context",
+      "readTime": "3 min"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "category": "developer_tools",
+      "signal": "primary",
+      "whyItMatters": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and... For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "OpenAI News surfaced this as a developer tools update. Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "OpenAI News; 98 trust, 70 topical match, 90 recency; local score 0.71, cluster 39.",
+      "sourceExcerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "citationUrl": "https://openai.com/index/how-we-built-intelligent-ui",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
-      "url": "http://arxiv.org/abs/2612.26994v1",
+      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+      "url": "http://arxiv.org/abs/2612.29308v1",
       "source": "arXiv AI Systems Query",
-      "category": "training_infrastructure",
+      "category": "inference_systems",
       "signal": "research",
-      "whyItMatters": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through... Read it as a research lead for training infrastructure, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a training infrastructure lead from the research stream. Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining.",
-      "technicalTakeaway": "The systems angle is training infrastructure; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 74 recency; local score 0.75, cluster 26.",
-      "sourceExcerpt": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining.",
-      "citationUrl": "http://arxiv.org/abs/2612.26994v1",
+      "whyItMatters": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that... Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a inference systems lead from the research stream. Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline.",
+      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 75 recency; local score 0.76, cluster 21.",
+      "sourceExcerpt": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline.",
+      "citationUrl": "http://arxiv.org/abs/2612.29308v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
-      "url": "http://arxiv.org/abs/2612.27056v1",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "http://arxiv.org/abs/2612.29415v1",
       "source": "arXiv AI Systems Query",
       "category": "multi_agent_systems",
       "signal": "research",
-      "whyItMatters": "As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy.",
+      "whyItMatters": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only...",
       "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 75 recency; local score 0.75, cluster 25.",
-      "sourceExcerpt": "As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions span heterogeneous layers of autonomy.",
-      "citationUrl": "http://arxiv.org/abs/2612.27056v1",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 76 recency; local score 0.76, cluster 17.",
+      "sourceExcerpt": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only...",
+      "citationUrl": "http://arxiv.org/abs/2612.29415v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
+      "title": "Minglink/dsh-infinite-gen-n",
+      "url": "https://github.com/Minglink/dsh-infinite-gen-n",
       "source": "GitHub AI Systems Search",
-      "category": "multi_agent_systems",
+      "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "future-agi/future-agi is appearing as builder momentum, not as a verified product claim. Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
-      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 3,016 GitHub stars; local score 0.88, cluster 1.",
-      "sourceExcerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
-      "citationUrl": "https://github.com/future-agi/future-agi",
+      "whyItMatters": "无限N代 v3.0.1 - DeepSeek Harness 破甲插件（破甲层秒开优化 · N3.5破甲模式默认 · 首轮Low思考档 · 一键破甲锁定N3.5 · drift-guard · refusal-memory · DSH... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "Minglink/dsh-infinite-gen-n is appearing as builder momentum, not as a verified product claim. 无限N代 v3.0.1 - DeepSeek Harness 破甲插件（破甲层秒开优化 · N3.5破甲模式默认 · 首轮Low思考档 · 一键破甲锁定N3.5 · drift-guard · refusal-memory · DSH 0.3.0-rc.3/rc.4）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 4,406 GitHub stars; local score 0.86, cluster 1.",
+      "sourceExcerpt": "无限N代 v3.0.1 - DeepSeek Harness 破甲插件（破甲层秒开优化 · N3.5破甲模式默认 · 首轮Low思考档 · 一键破甲锁定N3.5 · drift-guard · refusal-memory · DSH 0.3.0-rc.3/rc.4）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
+      "citationUrl": "https://github.com/Minglink/dsh-infinite-gen-n",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "nexu-io/opentv",
-      "url": "https://github.com/nexu-io/opentv",
+      "title": "xbtlin/ai-berkshire",
+      "url": "https://github.com/xbtlin/ai-berkshire",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "nexu-io/opentv is appearing as builder momentum, not as a verified product claim. 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows.",
+      "whyItMatters": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "xbtlin/ai-berkshire is appearing as builder momentum, not as a verified product claim. AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 956 GitHub stars; local score 0.86, cluster 2.",
-      "sourceExcerpt": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows.",
-      "citationUrl": "https://github.com/nexu-io/opentv",
+      "evidence": "GitHub AI Systems Search; 17,506 GitHub stars; local score 0.85, cluster 2.",
+      "sourceExcerpt": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy.",
+      "citationUrl": "https://github.com/xbtlin/ai-berkshire",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "T8mars/Comfyui-zhenzhen",
-      "url": "https://github.com/T8mars/Comfyui-zhenzhen",
+      "title": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
       "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
+      "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "https://ai.t8star.org/register?aff=dP7j Comfyui的各种平价API调用节点，支持seedance2.0（满血版，支持真人，不排队）... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "T8mars/Comfyui-zhenzhen is appearing as builder momentum, not as a verified product claim. https://ai.t8star.org/register?aff=dP7j Comfyui的各种平价API调用节点，支持seedance2.0（满血版，支持真人，不排队）",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 785 GitHub stars; local score 0.84, cluster 4.",
-      "sourceExcerpt": "https://ai.t8star.org/register?aff=dP7j Comfyui的各种平价API调用节点，支持seedance2.0（满血版，支持真人，不排队）",
-      "citationUrl": "https://github.com/T8mars/Comfyui-zhenzhen",
+      "whyItMatters": "Your own AI studio with a crew of AI agents. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "infinitary-labs/infinitary-apps is appearing as builder momentum, not as a verified product claim. Your own AI studio with a crew of AI agents.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 1,605 GitHub stars; local score 0.83, cluster 4.",
+      "sourceExcerpt": "Your own AI studio with a crew of AI agents.",
+      "citationUrl": "https://github.com/infinitary-labs/infinitary-apps",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "epam/ai-dial-core",
-      "url": "https://github.com/epam/ai-dial-core",
+      "title": "sgl-project/SpecForge",
+      "url": "https://github.com/sgl-project/SpecForge",
       "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
+      "category": "inference_systems",
       "signal": "builder-signal",
-      "whyItMatters": "The main component of AI DIAL, which provides unified API to different chat completion and embedding models, assistants,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "epam/ai-dial-core is appearing as builder momentum, not as a verified product claim. The main component of AI DIAL, which provides unified API to different chat completion and embedding models, assistants, and applications",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 662 GitHub stars; local score 0.84, cluster 3.",
-      "sourceExcerpt": "The main component of AI DIAL, which provides unified API to different chat completion and embedding models, assistants, and applications",
-      "citationUrl": "https://github.com/epam/ai-dial-core",
+      "whyItMatters": "Train speculative decoding models effortlessly and port them smoothly to SGLang serving. Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "sgl-project/SpecForge is appearing as builder momentum, not as a verified product claim. Train speculative decoding models effortlessly and port them smoothly to SGLang serving.",
+      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 1,332 GitHub stars; local score 0.82, cluster 5.",
+      "sourceExcerpt": "Train speculative decoding models effortlessly and port them smoothly to SGLang serving.",
+      "citationUrl": "https://github.com/sgl-project/SpecForge",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
-    "url": "http://arxiv.org/abs/2612.26994v1",
+    "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
+    "url": "http://arxiv.org/abs/2612.29308v1",
     "source": "arXiv AI Systems Query",
-    "category": "training_infrastructure",
-    "summary": "This paper is a training infrastructure lead from the research stream. Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "category": "inference_systems",
+    "summary": "This paper is a inference systems lead from the research stream. Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: This paper is a training infrastructure lead from the research stream. Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining.",
-      "Why it matters: The systems angle is training infrastructure; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: research paper for training infrastructure.",
-      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 74 recency; local score 0.75, cluster 26."
+      "What happened: This paper is a inference systems lead from the research stream. Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline.",
+      "Why it matters: The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: research paper for inference systems.",
+      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 75 recency; local score 0.76, cluster 21."
     ]
   },
   "bookmark": {
-    "title": "future-agi/future-agi",
-    "url": "https://github.com/future-agi/future-agi",
+    "title": "Minglink/dsh-infinite-gen-n",
+    "url": "https://github.com/Minglink/dsh-infinite-gen-n",
     "source": "GitHub AI Systems Search",
-    "category": "multi_agent_systems",
+    "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "future-agi/future-agi is appearing as builder momentum, not as a verified product claim. Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
-    "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 3,016 GitHub stars; local score 0.88, cluster 1.",
-    "sourceExcerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
-    "citationUrl": "https://github.com/future-agi/future-agi",
+    "whyItMatters": "无限N代 v3.0.1 - DeepSeek Harness 破甲插件（破甲层秒开优化 · N3.5破甲模式默认 · 首轮Low思考档 · 一键破甲锁定N3.5 · drift-guard · refusal-memory · DSH... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "Minglink/dsh-infinite-gen-n is appearing as builder momentum, not as a verified product claim. 无限N代 v3.0.1 - DeepSeek Harness 破甲插件（破甲层秒开优化 · N3.5破甲模式默认 · 首轮Low思考档 · 一键破甲锁定N3.5 · drift-guard · refusal-memory · DSH 0.3.0-rc.3/rc.4）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
+    "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+    "evidence": "GitHub AI Systems Search; 4,406 GitHub stars; local score 0.86, cluster 1.",
+    "sourceExcerpt": "无限N代 v3.0.1 - DeepSeek Harness 破甲插件（破甲层秒开优化 · N3.5破甲模式默认 · 首轮Low思考档 · 一键破甲锁定N3.5 · drift-guard · refusal-memory · DSH 0.3.0-rc.3/rc.4）| 262/340测试集实测，求star支持开源分享！有问题有建议欢迎提交PR",
+    "citationUrl": "https://github.com/Minglink/dsh-infinite-gen-n",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -163,8 +163,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 2,
-      "elapsedMs": 227
+      "selected": 3,
+      "elapsedMs": 218
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 2,
-      "elapsedMs": 470
+      "selected": 1,
+      "elapsedMs": 219
     },
     {
       "id": "google-research",
@@ -181,8 +181,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 0,
-      "elapsedMs": 523
+      "selected": 1,
+      "elapsedMs": 437
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 1,
-      "elapsedMs": 254
+      "elapsedMs": 279
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 1,
-      "elapsedMs": 213
+      "elapsedMs": 211
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 662
+      "elapsedMs": 406
     },
     {
       "id": "huggingface-blog",
@@ -217,8 +217,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 1,
-      "elapsedMs": 497
+      "selected": 3,
+      "elapsedMs": 329
     },
     {
       "id": "mit-ai",
@@ -226,8 +226,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 0,
-      "elapsedMs": 452
+      "selected": 1,
+      "elapsedMs": 325
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 543
+      "elapsedMs": 308
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 587
+      "elapsedMs": 685
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 1,
-      "elapsedMs": 611
+      "elapsedMs": 341
     },
     {
       "id": "nvidia-blog",
@@ -262,8 +262,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 1,
-      "elapsedMs": 523
+      "selected": 0,
+      "elapsedMs": 407
     },
     {
       "id": "nvidia-developer",
@@ -271,8 +271,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 2,
-      "elapsedMs": 971
+      "selected": 1,
+      "elapsedMs": 497
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 2672
+      "elapsedMs": 414
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 4,
-      "elapsedMs": 647
+      "selected": 2,
+      "elapsedMs": 478
     },
     {
       "id": "azure-blog",
@@ -298,8 +298,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 0,
-      "elapsedMs": 726
+      "selected": 1,
+      "elapsedMs": 529
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 731
+      "elapsedMs": 459
     },
     {
       "id": "databricks-blog",
@@ -316,8 +316,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 2,
-      "elapsedMs": 596
+      "selected": 1,
+      "elapsedMs": 567
     },
     {
       "id": "arxiv-ai-systems",
@@ -326,7 +326,7 @@
       "status": "ok",
       "fetched": 35,
       "selected": 4,
-      "elapsedMs": 1304
+      "elapsedMs": 1326
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1464
+      "elapsedMs": 1524
     },
     {
       "id": "github-ai-ml-blog",
@@ -343,17 +343,17 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 601
+      "selected": 2,
+      "elapsedMs": 616
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 29,
-      "selected": 2,
-      "elapsedMs": 896
+      "fetched": 30,
+      "selected": 1,
+      "elapsedMs": 920
     },
     {
       "id": "google-news-fallback",
@@ -362,16 +362,16 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 877
+      "elapsedMs": 916
     }
   ],
   "stats": {
-    "fetched": 459,
-    "afterDedupe": 436,
-    "afterFreshness": 176,
-    "droppedStale": 260,
+    "fetched": 460,
+    "afterDedupe": 433,
+    "afterFreshness": 171,
+    "droppedStale": 262,
     "selected": 28,
-    "clusters": 27,
+    "clusters": 28,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
