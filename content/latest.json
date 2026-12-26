@@ -1,69 +1,101 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T19:13:13.497Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T17:55:54.099Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "source": "Cloudflare AI",
-      "category": "inference_systems",
-      "signal": "primary",
-      "whyItMatters": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "Cloudflare AI surfaced this as a inference systems update. Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale.",
-      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "Cloudflare AI; 78 trust, 85 topical match, 51 recency; local score 0.64, cluster 47.",
-      "sourceExcerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale.",
-      "citationUrl": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "MIT at COP31: Progress beyond the negotiating table",
-      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-      "source": "MIT News AI",
-      "category": "datacenter_power_compute",
-      "signal": "primary",
-      "whyItMatters": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate... For systems readers, the useful lens is datacenter power compute: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "MIT News AI surfaced this as a datacenter power compute update. From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-      "technicalTakeaway": "The systems angle is datacenter power compute; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "MIT News AI; 78 trust, 50 topical match, 72 recency; local score 0.57, cluster 51.",
-      "sourceExcerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-      "citationUrl": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
-      "url": "http://arxiv.org/abs/2612.41283v1",
-      "source": "arXiv AI Systems Query",
-      "category": "model_architecture_math",
-      "signal": "research",
-      "whyItMatters": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck... Read it as a research lead for model architecture math, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a model architecture math lead from the research stream. While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation.",
-      "technicalTakeaway": "The systems angle is model architecture math; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 73 recency; local score 0.75, cluster 20.",
-      "sourceExcerpt": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation.",
-      "citationUrl": "http://arxiv.org/abs/2612.41283v1",
-      "contextQuality": "source-grounded",
-      "readTime": "paper skim"
-    },
-    {
-      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
-      "url": "http://arxiv.org/abs/2612.41316v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.41437v1",
       "source": "arXiv AI Systems Query",
       "category": "multi_agent_systems",
       "signal": "research",
-      "whyItMatters": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation.",
+      "whyItMatters": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL)... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
       "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 73 recency; local score 0.75, cluster 18.",
-      "sourceExcerpt": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation.",
-      "citationUrl": "http://arxiv.org/abs/2612.41316v1",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 51 recency; local score 0.71, cluster 17.",
+      "sourceExcerpt": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
+      "citationUrl": "http://arxiv.org/abs/2612.41437v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "http://arxiv.org/abs/2612.41368v1",
+      "source": "arXiv AI Systems Query",
+      "category": "multi_agent_systems",
+      "signal": "research",
+      "whyItMatters": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness -... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
+      "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 50 recency; local score 0.71, cluster 18.",
+      "sourceExcerpt": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
+      "citationUrl": "http://arxiv.org/abs/2612.41368v1",
+      "contextQuality": "source-grounded",
+      "readTime": "paper skim"
+    },
+    {
+      "title": "Vigil-SOC/vigil",
+      "url": "https://github.com/Vigil-SOC/vigil",
+      "source": "GitHub AI Systems Search",
+      "category": "multi_agent_systems",
+      "signal": "builder-signal",
+      "whyItMatters": "Open-source agentic AI SOC with a human on the loop. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "Vigil-SOC/vigil is appearing as builder momentum, not as a verified product claim. Open-source agentic AI SOC with a human on the loop.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 872 GitHub stars; local score 0.87, cluster 1.",
+      "sourceExcerpt": "Open-source agentic AI SOC with a human on the loop.",
+      "citationUrl": "https://github.com/Vigil-SOC/vigil",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "source": "GitHub AI Systems Search",
+      "category": "inference_systems",
+      "signal": "builder-signal",
+      "whyItMatters": "Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "cheaper-inference/OmniRoute is appearing as builder momentum, not as a verified product claim. ~11.8B free tokens a month.",
+      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 96,657 GitHub stars; local score 0.86, cluster 2.",
+      "sourceExcerpt": "~11.8B free tokens a month.",
+      "citationUrl": "https://github.com/cheaper-inference/OmniRoute",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "http://arxiv.org/abs/2612.41428v1",
+      "source": "arXiv AI Systems Query",
+      "category": "inference_systems",
+      "signal": "research",
+      "whyItMatters": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a inference systems lead from the research stream. Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.",
+      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 95 topical match, 51 recency; local score 0.70, cluster 22.",
+      "sourceExcerpt": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.",
+      "citationUrl": "http://arxiv.org/abs/2612.41428v1",
+      "contextQuality": "source-grounded",
+      "readTime": "paper skim"
+    }
+  ],
+  "watchlist": [
+    {
+      "title": "garylab/MakeMoneyWithAI",
+      "url": "https://github.com/garylab/MakeMoneyWithAI",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "A list of open-source AI projects you can use to generate income easily. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "garylab/MakeMoneyWithAI is appearing as builder momentum, not as a verified product claim. A list of open-source AI projects you can use to generate income easily.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "GitHub AI Systems Search; 1,381 GitHub stars; local score 0.84, cluster 5.",
+      "sourceExcerpt": "A list of open-source AI projects you can use to generate income easily.",
+      "citationUrl": "https://github.com/garylab/MakeMoneyWithAI",
+      "contextQuality": "thin public context",
+      "readTime": "3 min"
     },
     {
       "title": "future-agi/future-agi",
@@ -74,85 +106,53 @@
       "whyItMatters": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
       "brief": "future-agi/future-agi is appearing as builder momentum, not as a verified product claim. Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 5,754 GitHub stars; local score 0.84, cluster 1.",
+      "evidence": "GitHub AI Systems Search; 6,331 GitHub stars; local score 0.84, cluster 4.",
       "sourceExcerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
       "citationUrl": "https://github.com/future-agi/future-agi",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
-    }
-  ],
-  "watchlist": [
-    {
-      "title": "Sagargupta16/awesome-mcp-servers",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "Sagargupta16/awesome-mcp-servers is appearing as builder momentum, not as a verified product claim. A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 907 GitHub stars; local score 0.84, cluster 2.",
-      "sourceExcerpt": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "citationUrl": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
     },
     {
-      "title": "ruisv/rcdl",
-      "url": "https://github.com/ruisv/rcdl",
-      "source": "GitHub AI Systems Search",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News",
       "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "RKNPU AI framework for Rockchip RK3588 / RK3576 / RK356x (tested on RK3588 and RK3576), C++17 + Python:... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "ruisv/rcdl is appearing as builder momentum, not as a verified product claim. RKNPU AI framework for Rockchip RK3588 / RK3576 / RK356x (tested on RK3588 and RK3576), C++17 + Python: vision, speech and LLMs on the NPU (Qwen3.5 chat, images and tool calls; PaddleOCR-VL document parsing), its own...",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 112 GitHub stars; local score 0.83, cluster 5.",
-      "sourceExcerpt": "RKNPU AI framework for Rockchip RK3588 / RK3576 / RK356x (tested on RK3588 and RK3576), C++17 + Python: vision, speech and LLMs on the NPU (Qwen3.5 chat, images and tool calls; PaddleOCR-VL document parsing), its own...",
-      "citationUrl": "https://github.com/ruisv/rcdl",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "oxidezap/whatsapp-rust",
-      "url": "https://github.com/oxidezap/whatsapp-rust",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "Whatsapp client written purely in Rust... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "oxidezap/whatsapp-rust is appearing as builder momentum, not as a verified product claim. Whatsapp client written purely in Rust",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "GitHub AI Systems Search; 1,275 GitHub stars; local score 0.83, cluster 4.",
-      "sourceExcerpt": "Whatsapp client written purely in Rust",
-      "citationUrl": "https://github.com/oxidezap/whatsapp-rust",
+      "signal": "community-signal",
+      "whyItMatters": "Hacker News discussion signal with 212 points and 141 comments. Treat it as an attention signal around developer tools; follow the original linked source before drawing conclusions.",
+      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 212 points and 141 comments.",
+      "technicalTakeaway": "Treat the discussion as a demand or attention marker around developer tools, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Hacker News; 212 HN points; local score 0.70, cluster 20.",
+      "sourceExcerpt": "Hacker News discussion signal with 212 points and 141 comments.",
+      "citationUrl": "https://github.com/daedlock/hyperbox",
       "contextQuality": "thin public context",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
-    "url": "http://arxiv.org/abs/2612.41283v1",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "url": "http://arxiv.org/abs/2612.41437v1",
     "source": "arXiv AI Systems Query",
-    "category": "model_architecture_math",
-    "summary": "This paper is a model architecture math lead from the research stream. While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "category": "multi_agent_systems",
+    "summary": "This paper is a multi agent systems lead from the research stream. Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: This paper is a model architecture math lead from the research stream. While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation.",
-      "Why it matters: The systems angle is model architecture math; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: research paper for model architecture math.",
-      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 73 recency; local score 0.75, cluster 20."
+      "What happened: This paper is a multi agent systems lead from the research stream. Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
+      "Why it matters: The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: research paper for multi agent systems.",
+      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 51 recency; local score 0.71, cluster 17."
     ]
   },
   "bookmark": {
-    "title": "future-agi/future-agi",
-    "url": "https://github.com/future-agi/future-agi",
+    "title": "Vigil-SOC/vigil",
+    "url": "https://github.com/Vigil-SOC/vigil",
     "source": "GitHub AI Systems Search",
     "category": "multi_agent_systems",
     "signal": "builder-signal",
-    "whyItMatters": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "future-agi/future-agi is appearing as builder momentum, not as a verified product claim. Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
+    "whyItMatters": "Open-source agentic AI SOC with a human on the loop. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "Vigil-SOC/vigil is appearing as builder momentum, not as a verified product claim. Open-source agentic AI SOC with a human on the loop.",
     "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 5,754 GitHub stars; local score 0.84, cluster 1.",
-    "sourceExcerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
-    "citationUrl": "https://github.com/future-agi/future-agi",
+    "evidence": "GitHub AI Systems Search; 872 GitHub stars; local score 0.87, cluster 1.",
+    "sourceExcerpt": "Open-source agentic AI SOC with a human on the loop.",
+    "citationUrl": "https://github.com/Vigil-SOC/vigil",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -164,7 +164,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 370
+      "elapsedMs": 255
     },
     {
       "id": "google-ai",
@@ -173,7 +173,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 146
+      "elapsedMs": 267
     },
     {
       "id": "google-research",
@@ -182,7 +182,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 990
+      "elapsedMs": 349
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 133
+      "elapsedMs": 271
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 241
+      "elapsedMs": 251
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 610
+      "elapsedMs": 287
     },
     {
       "id": "huggingface-blog",
@@ -218,7 +218,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 340
+      "elapsedMs": 333
     },
     {
       "id": "mit-ai",
@@ -226,8 +226,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 1,
-      "elapsedMs": 327
+      "selected": 0,
+      "elapsedMs": 324
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 363
+      "elapsedMs": 376
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 485
+      "elapsedMs": 757
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 0,
-      "elapsedMs": 451
+      "elapsedMs": 396
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 521
+      "elapsedMs": 424
     },
     {
       "id": "nvidia-developer",
@@ -272,7 +272,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 517
+      "elapsedMs": 541
     },
     {
       "id": "cloudflare-ai",
@@ -280,8 +280,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 1,
-      "elapsedMs": 340
+      "selected": 0,
+      "elapsedMs": 428
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 3,
-      "elapsedMs": 505
+      "selected": 0,
+      "elapsedMs": 514
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 446
+      "elapsedMs": 414
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 559
+      "elapsedMs": 410
     },
     {
       "id": "databricks-blog",
@@ -317,7 +317,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 424
+      "elapsedMs": 435
     },
     {
       "id": "arxiv-ai-systems",
@@ -326,7 +326,7 @@
       "status": "ok",
       "fetched": 35,
       "selected": 4,
-      "elapsedMs": 1429
+      "elapsedMs": 1556
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1268
+      "elapsedMs": 1214
     },
     {
       "id": "github-ai-ml-blog",
@@ -344,16 +344,16 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 575
+      "elapsedMs": 541
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 36,
-      "selected": 2,
-      "elapsedMs": 1357
+      "fetched": 27,
+      "selected": 4,
+      "elapsedMs": 769
     },
     {
       "id": "google-news-fallback",
@@ -362,16 +362,16 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 826
+      "elapsedMs": 813
     }
   ],
   "stats": {
-    "fetched": 466,
-    "afterDedupe": 447,
-    "afterFreshness": 125,
-    "droppedStale": 322,
-    "selected": 19,
-    "clusters": 17,
+    "fetched": 457,
+    "afterDedupe": 437,
+    "afterFreshness": 96,
+    "droppedStale": 341,
+    "selected": 16,
+    "clusters": 15,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
