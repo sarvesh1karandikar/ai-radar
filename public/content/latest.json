@@ -1,100 +1,38 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T17:55:54.099Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T18:21:50.864Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "url": "http://arxiv.org/abs/2612.41437v1",
-      "source": "arXiv AI Systems Query",
-      "category": "multi_agent_systems",
-      "signal": "research",
-      "whyItMatters": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL)... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
-      "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 51 recency; local score 0.71, cluster 17.",
-      "sourceExcerpt": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
-      "citationUrl": "http://arxiv.org/abs/2612.41437v1",
-      "contextQuality": "source-grounded",
-      "readTime": "paper skim"
-    },
-    {
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "url": "http://arxiv.org/abs/2612.41368v1",
-      "source": "arXiv AI Systems Query",
-      "category": "multi_agent_systems",
-      "signal": "research",
-      "whyItMatters": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness -... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
-      "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 50 recency; local score 0.71, cluster 18.",
-      "sourceExcerpt": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.",
-      "citationUrl": "http://arxiv.org/abs/2612.41368v1",
-      "contextQuality": "source-grounded",
-      "readTime": "paper skim"
-    },
-    {
-      "title": "Vigil-SOC/vigil",
-      "url": "https://github.com/Vigil-SOC/vigil",
-      "source": "GitHub AI Systems Search",
-      "category": "multi_agent_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Open-source agentic AI SOC with a human on the loop. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "Vigil-SOC/vigil is appearing as builder momentum, not as a verified product claim. Open-source agentic AI SOC with a human on the loop.",
-      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 872 GitHub stars; local score 0.87, cluster 1.",
-      "sourceExcerpt": "Open-source agentic AI SOC with a human on the loop.",
-      "citationUrl": "https://github.com/Vigil-SOC/vigil",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "cheaper-inference/OmniRoute",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "source": "GitHub AI Systems Search",
-      "category": "inference_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Treat it as builder momentum in inference systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "cheaper-inference/OmniRoute is appearing as builder momentum, not as a verified product claim. ~11.8B free tokens a month.",
-      "technicalTakeaway": "Track the repository as a inference systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 96,657 GitHub stars; local score 0.86, cluster 2.",
-      "sourceExcerpt": "~11.8B free tokens a month.",
-      "citationUrl": "https://github.com/cheaper-inference/OmniRoute",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "url": "http://arxiv.org/abs/2612.41428v1",
-      "source": "arXiv AI Systems Query",
-      "category": "inference_systems",
-      "signal": "research",
-      "whyItMatters": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a inference systems lead from the research stream. Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.",
-      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 95 topical match, 51 recency; local score 0.70, cluster 22.",
-      "sourceExcerpt": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.",
-      "citationUrl": "http://arxiv.org/abs/2612.41428v1",
-      "contextQuality": "source-grounded",
-      "readTime": "paper skim"
-    }
-  ],
-  "watchlist": [
-    {
-      "title": "garylab/MakeMoneyWithAI",
-      "url": "https://github.com/garylab/MakeMoneyWithAI",
+      "title": "DasterProkio/awesome-ai-companion",
+      "url": "https://github.com/DasterProkio/awesome-ai-companion",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "A list of open-source AI projects you can use to generate income easily. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "garylab/MakeMoneyWithAI is appearing as builder momentum, not as a verified product claim. A list of open-source AI projects you can use to generate income easily.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "GitHub AI Systems Search; 1,381 GitHub stars; local score 0.84, cluster 5.",
-      "sourceExcerpt": "A list of open-source AI projects you can use to generate income easily.",
-      "citationUrl": "https://github.com/garylab/MakeMoneyWithAI",
-      "contextQuality": "thin public context",
+      "whyItMatters": "Open-source AI companions, desktop pets, long-term memory & proactive chat. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "DasterProkio/awesome-ai-companion is appearing as builder momentum, not as a verified product claim. Open-source AI companions, desktop pets, long-term memory & proactive chat.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 1,453 GitHub stars; local score 0.85, cluster 1.",
+      "sourceExcerpt": "Open-source AI companions, desktop pets, long-term memory & proactive chat.",
+      "citationUrl": "https://github.com/DasterProkio/awesome-ai-companion",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "activepieces/activepieces",
+      "url": "https://github.com/activepieces/activepieces",
+      "source": "GitHub AI Systems Search",
+      "category": "multi_agent_systems",
+      "signal": "builder-signal",
+      "whyItMatters": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "activepieces/activepieces is appearing as builder momentum, not as a verified product claim. AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 26,330 GitHub stars; local score 0.84, cluster 5.",
+      "sourceExcerpt": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+      "citationUrl": "https://github.com/activepieces/activepieces",
+      "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
@@ -106,53 +44,115 @@
       "whyItMatters": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
       "brief": "future-agi/future-agi is appearing as builder momentum, not as a verified product claim. Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 6,331 GitHub stars; local score 0.84, cluster 4.",
+      "evidence": "GitHub AI Systems Search; 6,993 GitHub stars; local score 0.84, cluster 2.",
       "sourceExcerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
       "citationUrl": "https://github.com/future-agi/future-agi",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "source": "Hacker News",
+      "title": "AleksNeStu/ai-real-estate-assistant",
+      "url": "https://github.com/AleksNeStu/ai-real-estate-assistant",
+      "source": "GitHub AI Systems Search",
       "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "Open-source AI property search: ask in a sentence, see the matches on a map next to official sale... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "AleksNeStu/ai-real-estate-assistant is appearing as builder momentum, not as a verified product claim. Open-source AI property search: ask in a sentence, see the matches on a map next to official sale prices.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 335 GitHub stars; local score 0.84, cluster 3.",
+      "sourceExcerpt": "Open-source AI property search: ask in a sentence, see the matches on a map next to official sale prices.",
+      "citationUrl": "https://github.com/AleksNeStu/ai-real-estate-assistant",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "category": "datacenter_power_compute",
       "signal": "community-signal",
-      "whyItMatters": "Hacker News discussion signal with 212 points and 141 comments. Treat it as an attention signal around developer tools; follow the original linked source before drawing conclusions.",
-      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 212 points and 141 comments.",
-      "technicalTakeaway": "Treat the discussion as a demand or attention marker around developer tools, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hacker News; 212 HN points; local score 0.70, cluster 20.",
-      "sourceExcerpt": "Hacker News discussion signal with 212 points and 141 comments.",
-      "citationUrl": "https://github.com/daedlock/hyperbox",
+      "whyItMatters": "Hacker News discussion signal with 206 points and 134 comments. Treat it as an attention signal around datacenter power compute; follow the original linked source before drawing conclusions.",
+      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 206 points and 134 comments.",
+      "technicalTakeaway": "Treat the discussion as a demand or attention marker around datacenter power compute, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Hacker News; 206 HN points; local score 0.65, cluster 19.",
+      "sourceExcerpt": "Hacker News discussion signal with 206 points and 134 comments.",
+      "citationUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "contextQuality": "thin public context",
       "readTime": "3 min"
     }
   ],
+  "watchlist": [
+    {
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "source": "Hacker News",
+      "category": "model_security",
+      "signal": "community-signal",
+      "whyItMatters": "Hacker News discussion signal with 179 points and 200 comments. Treat it as an attention signal around model security; follow the original linked source before drawing conclusions.",
+      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 179 points and 200 comments.",
+      "technicalTakeaway": "Treat the discussion as a demand or attention marker around model security, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Hacker News; 179 HN points; local score 0.64, cluster 20.",
+      "sourceExcerpt": "Hacker News discussion signal with 179 points and 200 comments.",
+      "citationUrl": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "contextQuality": "thin public context",
+      "readTime": "3 min"
+    },
+    {
+      "title": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYmRwT1lEa3hRSG4zWlE4VF9qWGpyTFRTaXIzMjc4bTJsaG1LamZrQnBSd1dLYWRNd0tKZUp3R2F3NXNBb1lTOWlBckFpazV5R2RGSkZYY01DT1Nncnk1ZjJ3LVg5VzByRlFIWlVhVFZxOW5OUjRvbGxSWHNQank4SnpKeEp6QzBxeTlqV0JnOGdFdEI0SlRtMXNCUUhyTVdHYkY4RFRPSk5kblJKUUQ3UFNycXNGRm9KcmpYWjFNWGEyaHV3TWwyMlRQcWNxWkM0OWFMTg?oc=5",
+      "source": "Google News Fallback",
+      "category": "inference_systems",
+      "signal": "discovery",
+      "whyItMatters": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips Windows... Use it as discovery context for inference systems until a stronger public source confirms the details.",
+      "brief": "This is a fallback discovery item for inference systems. Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips Windows Forum",
+      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Google News Fallback; 45 trust, 50 topical match, 90 recency; local score 0.51, cluster 21.",
+      "sourceExcerpt": "Nvidia Vera Rubin Ships With 10x Lower AI Inference Cost Claim as Cloud Providers Build Custom Chips Windows Forum",
+      "citationUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYmRwT1lEa3hRSG4zWlE4VF9qWGpyTFRTaXIzMjc4bTJsaG1LamZrQnBSd1dLYWRNd0tKZUp3R2F3NXNBb1lTOWlBckFpazV5R2RGSkZYY01DT1Nncnk1ZjJ3LVg5VzByRlFIWlVhVFZxOW5OUjRvbGxSWHNQank4SnpKeEp6QzBxeTlqV0JnOGdFdEI0SlRtMXNCUUhyTVdHYkY4RFRPSk5kblJKUUQ3UFNycXNGRm9KcmpYWjFNWGEyaHV3TWwyMlRQcWNxWkM0OWFMTg?oc=5",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "Fireworks AI Cuts Agent Inference Costs 75% With Flex and Spot GA - futurumgroup.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2JTWk5JQjdLd0pTV2pVaXViSmpWbDh2VkFIYWROUmhERjZjY3dCM1ZxdUZzYnJrTTdScGtQSFpiSW5IdDdhNnowc3ZXc1RMLWd4RGw2NjQ5MGJXeC1BckFlWDNza2F0bms5bU5qaXRDcnhpdEprQkRweG5pN19VNEVSdl83T2VLSlBNUzk3NDdlVEc4UGdjejJvTmpWa1oz?oc=5",
+      "source": "Google News Fallback",
+      "category": "multi_agent_systems",
+      "signal": "discovery",
+      "whyItMatters": "Fireworks AI Cuts Agent Inference Costs 75% With Flex and Spot GA futurumgroup.com... Use it as discovery context for multi agent systems until a stronger public source confirms the details.",
+      "brief": "This is a fallback discovery item for multi agent systems. Fireworks AI Cuts Agent Inference Costs 75% With Flex and Spot GA futurumgroup.com",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Google News Fallback; 45 trust, 48 topical match, 94 recency; local score 0.50, cluster 23.",
+      "sourceExcerpt": "Fireworks AI Cuts Agent Inference Costs 75% With Flex and Spot GA futurumgroup.com",
+      "citationUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2JTWk5JQjdLd0pTV2pVaXViSmpWbDh2VkFIYWROUmhERjZjY3dCM1ZxdUZzYnJrTTdScGtQSFpiSW5IdDdhNnowc3ZXc1RMLWd4RGw2NjQ5MGJXeC1BckFlWDNza2F0bms5bU5qaXRDcnhpdEprQkRweG5pN19VNEVSdl83T2VLSlBNUzk3NDdlVEc4UGdjejJvTmpWa1oz?oc=5",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    }
+  ],
   "deepDive": {
-    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-    "url": "http://arxiv.org/abs/2612.41437v1",
-    "source": "arXiv AI Systems Query",
-    "category": "multi_agent_systems",
-    "summary": "This paper is a multi agent systems lead from the research stream. Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "title": "DasterProkio/awesome-ai-companion",
+    "url": "https://github.com/DasterProkio/awesome-ai-companion",
+    "source": "GitHub AI Systems Search",
+    "category": "developer_tools",
+    "summary": "DasterProkio/awesome-ai-companion is appearing as builder momentum, not as a verified product claim. Open-source AI companions, desktop pets, long-term memory & proactive chat. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: This paper is a multi agent systems lead from the research stream. Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
-      "Why it matters: The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: research paper for multi agent systems.",
-      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 51 recency; local score 0.71, cluster 17."
+      "What happened: DasterProkio/awesome-ai-companion is appearing as builder momentum, not as a verified product claim. Open-source AI companions, desktop pets, long-term memory & proactive chat.",
+      "Why it matters: Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: builder signal for developer tools.",
+      "Evidence: GitHub AI Systems Search; 1,453 GitHub stars; local score 0.85, cluster 1."
     ]
   },
   "bookmark": {
-    "title": "Vigil-SOC/vigil",
-    "url": "https://github.com/Vigil-SOC/vigil",
+    "title": "DasterProkio/awesome-ai-companion",
+    "url": "https://github.com/DasterProkio/awesome-ai-companion",
     "source": "GitHub AI Systems Search",
-    "category": "multi_agent_systems",
+    "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "Open-source agentic AI SOC with a human on the loop. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "Vigil-SOC/vigil is appearing as builder momentum, not as a verified product claim. Open-source agentic AI SOC with a human on the loop.",
-    "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 872 GitHub stars; local score 0.87, cluster 1.",
-    "sourceExcerpt": "Open-source agentic AI SOC with a human on the loop.",
-    "citationUrl": "https://github.com/Vigil-SOC/vigil",
+    "whyItMatters": "Open-source AI companions, desktop pets, long-term memory & proactive chat. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "DasterProkio/awesome-ai-companion is appearing as builder momentum, not as a verified product claim. Open-source AI companions, desktop pets, long-term memory & proactive chat.",
+    "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+    "evidence": "GitHub AI Systems Search; 1,453 GitHub stars; local score 0.85, cluster 1.",
+    "sourceExcerpt": "Open-source AI companions, desktop pets, long-term memory & proactive chat.",
+    "citationUrl": "https://github.com/DasterProkio/awesome-ai-companion",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -164,7 +164,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 255
+      "elapsedMs": 273
     },
     {
       "id": "google-ai",
@@ -173,7 +173,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 267
+      "elapsedMs": 480
     },
     {
       "id": "google-research",
@@ -182,7 +182,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 349
+      "elapsedMs": 461
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 271
+      "elapsedMs": 115
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 251
+      "elapsedMs": 443
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 287
+      "elapsedMs": 615
     },
     {
       "id": "huggingface-blog",
@@ -218,7 +218,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 333
+      "elapsedMs": 270
     },
     {
       "id": "mit-ai",
@@ -227,7 +227,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 324
+      "elapsedMs": 342
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 376
+      "elapsedMs": 383
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 757
+      "elapsedMs": 686
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 0,
-      "elapsedMs": 396
+      "elapsedMs": 625
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 424
+      "elapsedMs": 476
     },
     {
       "id": "nvidia-developer",
@@ -272,7 +272,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 541
+      "elapsedMs": 500
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 428
+      "elapsedMs": 713
     },
     {
       "id": "aws-ml",
@@ -290,7 +290,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 514
+      "elapsedMs": 406
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 414
+      "elapsedMs": 475
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 410
+      "elapsedMs": 722
     },
     {
       "id": "databricks-blog",
@@ -317,7 +317,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 435
+      "elapsedMs": 383
     },
     {
       "id": "arxiv-ai-systems",
@@ -325,8 +325,8 @@
       "type": "arxiv",
       "status": "ok",
       "fetched": 35,
-      "selected": 4,
-      "elapsedMs": 1556
+      "selected": 0,
+      "elapsedMs": 1304
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1214
+      "elapsedMs": 1259
     },
     {
       "id": "github-ai-ml-blog",
@@ -344,16 +344,16 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 541
+      "elapsedMs": 722
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 27,
-      "selected": 4,
-      "elapsedMs": 769
+      "fetched": 21,
+      "selected": 3,
+      "elapsedMs": 773
     },
     {
       "id": "google-news-fallback",
@@ -362,16 +362,16 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 813
+      "elapsedMs": 697
     }
   ],
   "stats": {
-    "fetched": 457,
-    "afterDedupe": 437,
-    "afterFreshness": 96,
-    "droppedStale": 341,
-    "selected": 16,
-    "clusters": 15,
+    "fetched": 451,
+    "afterDedupe": 432,
+    "afterFreshness": 70,
+    "droppedStale": 362,
+    "selected": 11,
+    "clusters": 10,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
