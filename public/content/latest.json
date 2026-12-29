@@ -1,10 +1,25 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T23:12:37.925Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T20:38:41.270Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "category": "multi_agent_systems",
+      "signal": "primary",
+      "whyItMatters": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
+      "brief": "AWS Machine Learning Blog surfaced this as a multi agent systems update. Coding agents increasingly run unattended, with no human present to complete a browser sign-in.",
+      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "AWS Machine Learning Blog; 82 trust, 68 topical match, 96 recency; local score 0.70, cluster 36.",
+      "sourceExcerpt": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in.",
+      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
     {
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
@@ -14,145 +29,130 @@
       "whyItMatters": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
       "brief": "GitHub AI and ML Blog surfaced this as a developer tools update. When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward.",
       "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI and ML Blog; 72 trust, 90 topical match, 92 recency; local score 0.73, cluster 10.",
+      "evidence": "GitHub AI and ML Blog; 72 trust, 90 topical match, 70 recency; local score 0.69, cluster 41.",
       "sourceExcerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward.",
       "citationUrl": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "source": "AWS Machine Learning Blog",
-      "category": "developer_tools",
-      "signal": "primary",
-      "whyItMatters": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it... For systems readers, the useful lens is developer tools: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a developer tools update. Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
-      "technicalTakeaway": "The systems angle is developer tools; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 75 topical match, 93 recency; local score 0.72, cluster 13.",
-      "sourceExcerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands.",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "http://arxiv.org/abs/2612.45385v1",
+      "source": "arXiv AI Systems Query",
+      "category": "training_infrastructure",
+      "signal": "research",
+      "whyItMatters": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. Read it as a research lead for training infrastructure, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a training infrastructure lead from the research stream. Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs.",
+      "technicalTakeaway": "The systems angle is training infrastructure; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 73 recency; local score 0.75, cluster 16.",
+      "sourceExcerpt": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs.",
+      "citationUrl": "http://arxiv.org/abs/2612.45385v1",
       "contextQuality": "source-grounded",
-      "readTime": "3 min"
+      "readTime": "paper skim"
     },
     {
-      "title": "Sagargupta16/awesome-mcp-servers",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "Sagargupta16/awesome-mcp-servers is appearing as builder momentum, not as a verified product claim. A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 1,052 GitHub stars; local score 0.84, cluster 1.",
-      "sourceExcerpt": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "citationUrl": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "dexadata/dexaflow",
-      "url": "https://github.com/dexadata/dexaflow",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "Open source (Apache 2.0) workflow orchestrator that runs DAGs written with the Apache Airflow Task SDK on Kubernetes,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "dexadata/dexaflow is appearing as builder momentum, not as a verified product claim. Open source (Apache 2.0) workflow orchestrator that runs DAGs written with the Apache Airflow Task SDK on Kubernetes, one container image per DAG, with a Go control plane and the Apache Airflow UI.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 63 GitHub stars; local score 0.81, cluster 3.",
-      "sourceExcerpt": "Open source (Apache 2.0) workflow orchestrator that runs DAGs written with the Apache Airflow Task SDK on Kubernetes, one container image per DAG, with a Go control plane and the Apache Airflow UI.",
-      "citationUrl": "https://github.com/dexadata/dexaflow",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "source": "AWS Machine Learning Blog",
+      "title": "SteMy: Designing Agentic AI to Support Biology Lab Workflows",
+      "url": "http://arxiv.org/abs/2612.45214v1",
+      "source": "arXiv AI Systems Query",
       "category": "multi_agent_systems",
-      "signal": "primary",
-      "whyItMatters": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon... For systems readers, the useful lens is multi agent systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a multi agent systems update. Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon...",
-      "technicalTakeaway": "The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 65 topical match, 94 recency; local score 0.69, cluster 15.",
-      "sourceExcerpt": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon...",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "signal": "research",
+      "whyItMatters": "Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal,... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear.",
+      "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 72 recency; local score 0.75, cluster 22.",
+      "sourceExcerpt": "Agentic AI is increasingly capable of supporting scientific work, yet how such agents should fit the situated, longitudinal, and physically constrained nature of laboratory research remains unclear.",
+      "citationUrl": "http://arxiv.org/abs/2612.45214v1",
+      "contextQuality": "source-grounded",
+      "readTime": "paper skim"
+    },
+    {
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "Graphify-Labs/graphify is appearing as builder momentum, not as a verified product claim. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 166,422 GitHub stars; local score 0.87, cluster 1.",
+      "sourceExcerpt": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.",
+      "citationUrl": "https://github.com/Graphify-Labs/graphify",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "unixorn/awesome-zsh-plugins",
-      "url": "https://github.com/unixorn/awesome-zsh-plugins",
-      "source": "GitHub AI Systems Search",
-      "category": "developer_tools",
-      "signal": "builder-signal",
-      "whyItMatters": "A collection of ZSH frameworks, plugins, themes and tutorials. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "unixorn/awesome-zsh-plugins is appearing as builder momentum, not as a verified product claim. A collection of ZSH frameworks, plugins, themes and tutorials.",
-      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "GitHub AI Systems Search; 18,197 GitHub stars; local score 0.84, cluster 2.",
-      "sourceExcerpt": "A collection of ZSH frameworks, plugins, themes and tutorials.",
-      "citationUrl": "https://github.com/unixorn/awesome-zsh-plugins",
-      "contextQuality": "thin public context",
-      "readTime": "3 min"
-    },
-    {
-      "title": "suenot/profitmaker",
-      "url": "https://github.com/suenot/profitmaker",
+      "title": "mcpHQ/awesome-mcp-servers",
+      "url": "https://github.com/mcpHQ/awesome-mcp-servers",
       "source": "GitHub AI Systems Search",
       "category": "multi_agent_systems",
       "signal": "builder-signal",
-      "whyItMatters": "Crypto trading terminal on SolidJS 2: 100+ exchanges, your own widgets and modules, HTTP API, CLI and an... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "suenot/profitmaker is appearing as builder momentum, not as a verified product claim. Crypto trading terminal on SolidJS 2: 100+ exchanges, your own widgets and modules, HTTP API, CLI and an MCP server for AI agents.",
+      "whyItMatters": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "mcpHQ/awesome-mcp-servers is appearing as builder momentum, not as a verified product claim. A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services.",
       "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 373 GitHub stars; local score 0.81, cluster 4.",
-      "sourceExcerpt": "Crypto trading terminal on SolidJS 2: 100+ exchanges, your own widgets and modules, HTTP API, CLI and an MCP server for AI agents.",
-      "citationUrl": "https://github.com/suenot/profitmaker",
+      "evidence": "GitHub AI Systems Search; 229 GitHub stars; local score 0.82, cluster 3.",
+      "sourceExcerpt": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services.",
+      "citationUrl": "https://github.com/mcpHQ/awesome-mcp-servers",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "category": "business_signal",
-      "signal": "community-signal",
-      "whyItMatters": "Hacker News discussion signal with 434 points and 203 comments. Treat it as an attention signal around business signal; follow the original linked source before drawing conclusions.",
-      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 434 points and 203 comments.",
-      "technicalTakeaway": "Treat the discussion as a demand or attention marker around business signal, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
-      "evidence": "Hacker News; 434 HN points; local score 0.68, cluster 17.",
-      "sourceExcerpt": "Hacker News discussion signal with 434 points and 203 comments.",
-      "citationUrl": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "contextQuality": "thin public context",
+      "title": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub AI Systems Search",
+      "category": "multi_agent_systems",
+      "signal": "builder-signal",
+      "whyItMatters": "Your own AI studio with a crew of AI agents. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "infinitary-labs/infinitary-apps is appearing as builder momentum, not as a verified product claim. Your own AI studio with a crew of AI agents.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 2,092 GitHub stars; local score 0.83, cluster 2.",
+      "sourceExcerpt": "Your own AI studio with a crew of AI agents.",
+      "citationUrl": "https://github.com/infinitary-labs/infinitary-apps",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "open-metadata/OpenMetadata",
+      "url": "https://github.com/open-metadata/OpenMetadata",
+      "source": "GitHub AI Systems Search",
+      "category": "multi_agent_systems",
+      "signal": "builder-signal",
+      "whyItMatters": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "open-metadata/OpenMetadata is appearing as builder momentum, not as a verified product claim. The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 16,205 GitHub stars; local score 0.82, cluster 4.",
+      "sourceExcerpt": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+      "citationUrl": "https://github.com/open-metadata/OpenMetadata",
+      "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-    "source": "AWS Machine Learning Blog",
-    "category": "multi_agent_systems",
-    "summary": "AWS Machine Learning Blog surfaced this as a multi agent systems update. Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon... It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "url": "http://arxiv.org/abs/2612.45385v1",
+    "source": "arXiv AI Systems Query",
+    "category": "training_infrastructure",
+    "summary": "This paper is a training infrastructure lead from the research stream. Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: AWS Machine Learning Blog surfaced this as a multi agent systems update. Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon...",
-      "Why it matters: The systems angle is multi agent systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: primary-source item for multi agent systems.",
-      "Evidence: AWS Machine Learning Blog; 82 trust, 65 topical match, 94 recency; local score 0.69, cluster 15."
+      "What happened: This paper is a training infrastructure lead from the research stream. Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs.",
+      "Why it matters: The systems angle is training infrastructure; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: research paper for training infrastructure.",
+      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 73 recency; local score 0.75, cluster 16."
     ]
   },
   "bookmark": {
-    "title": "Sagargupta16/awesome-mcp-servers",
-    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "title": "Graphify-Labs/graphify",
+    "url": "https://github.com/Graphify-Labs/graphify",
     "source": "GitHub AI Systems Search",
     "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "Sagargupta16/awesome-mcp-servers is appearing as builder momentum, not as a verified product claim. A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "whyItMatters": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "Graphify-Labs/graphify is appearing as builder momentum, not as a verified product claim. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.",
     "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 1,052 GitHub stars; local score 0.84, cluster 1.",
-    "sourceExcerpt": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-    "citationUrl": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "evidence": "GitHub AI Systems Search; 166,422 GitHub stars; local score 0.87, cluster 1.",
+    "sourceExcerpt": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph.",
+    "citationUrl": "https://github.com/Graphify-Labs/graphify",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -164,7 +164,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 206
+      "elapsedMs": 232
     },
     {
       "id": "google-ai",
@@ -172,8 +172,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 0,
-      "elapsedMs": 424
+      "selected": 1,
+      "elapsedMs": 177
     },
     {
       "id": "google-research",
@@ -182,7 +182,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 478
+      "elapsedMs": 516
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 288
+      "elapsedMs": 204
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 317
+      "elapsedMs": 274
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 512
+      "elapsedMs": 322
     },
     {
       "id": "huggingface-blog",
@@ -218,7 +218,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 322
+      "elapsedMs": 210
     },
     {
       "id": "mit-ai",
@@ -227,7 +227,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 397
+      "elapsedMs": 254
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 411
+      "elapsedMs": 308
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 616
+      "elapsedMs": 666
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 1,
-      "elapsedMs": 418
+      "elapsedMs": 350
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 531
+      "elapsedMs": 344
     },
     {
       "id": "nvidia-developer",
@@ -272,7 +272,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 549
+      "elapsedMs": 503
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 489
+      "elapsedMs": 378
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 3,
-      "elapsedMs": 577
+      "selected": 4,
+      "elapsedMs": 430
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 626
+      "elapsedMs": 410
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 641
+      "elapsedMs": 389
     },
     {
       "id": "databricks-blog",
@@ -317,7 +317,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 623
+      "elapsedMs": 397
     },
     {
       "id": "arxiv-ai-systems",
@@ -325,8 +325,8 @@
       "type": "arxiv",
       "status": "ok",
       "fetched": 35,
-      "selected": 0,
-      "elapsedMs": 1647
+      "selected": 4,
+      "elapsedMs": 1242
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1490
+      "elapsedMs": 1286
     },
     {
       "id": "github-ai-ml-blog",
@@ -343,17 +343,17 @@
       "type": "rss",
       "status": "ok",
       "fetched": 10,
-      "selected": 1,
-      "elapsedMs": 757
+      "selected": 2,
+      "elapsedMs": 510
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 26,
-      "selected": 2,
-      "elapsedMs": 981
+      "fetched": 27,
+      "selected": 3,
+      "elapsedMs": 825
     },
     {
       "id": "google-news-fallback",
@@ -362,16 +362,16 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 948
+      "elapsedMs": 795
     }
   ],
   "stats": {
-    "fetched": 456,
+    "fetched": 457,
     "afterDedupe": 437,
-    "afterFreshness": 81,
-    "droppedStale": 356,
-    "selected": 15,
-    "clusters": 14,
+    "afterFreshness": 122,
+    "droppedStale": 315,
+    "selected": 23,
+    "clusters": 22,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
