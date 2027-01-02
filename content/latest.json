@@ -1,158 +1,158 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T20:41:23.807Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T18:52:10.013Z",
   "mode": "live",
   "title": "AI Systems Radar",
   "summary": "A daily systems-first reading issue for AI infrastructure, agents, inference, research, security, and builder momentum. The ranking is local and statistical; the claims stay tied to public sources.",
   "mustRead": [
     {
-      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-      "source": "AWS Machine Learning Blog",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "url": "http://arxiv.org/abs/2612.51164v1",
+      "source": "arXiv AI Systems Query",
       "category": "inference_systems",
-      "signal": "primary",
-      "whyItMatters": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. For systems readers, the useful lens is inference systems: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a inference systems update. Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters.",
-      "technicalTakeaway": "The systems angle is inference systems; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 68 topical match, 53 recency; local score 0.63, cluster 52.",
-      "sourceExcerpt": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters.",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
-      "source": "AWS Machine Learning Blog",
-      "category": "datacenter_power_compute",
-      "signal": "primary",
-      "whyItMatters": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you... For systems readers, the useful lens is datacenter power compute: what changes about building, serving, securing, or operating AI systems.",
-      "brief": "AWS Machine Learning Blog surfaced this as a datacenter power compute update. Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-      "technicalTakeaway": "The systems angle is datacenter power compute; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "AWS Machine Learning Blog; 82 trust, 45 topical match, 72 recency; local score 0.60, cluster 54.",
-      "sourceExcerpt": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.",
-      "citationUrl": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
-      "url": "http://arxiv.org/abs/2612.50992v1",
-      "source": "arXiv AI Systems Query",
-      "category": "multi_agent_systems",
       "signal": "research",
-      "whyItMatters": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound.",
-      "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 72 recency; local score 0.75, cluster 20.",
-      "sourceExcerpt": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound.",
-      "citationUrl": "http://arxiv.org/abs/2612.50992v1",
+      "whyItMatters": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex... Read it as a research lead for inference systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a inference systems lead from the research stream. Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes.",
+      "technicalTakeaway": "The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "arXiv AI Systems Query; 82 trust, 70 topical match, 50 recency; local score 0.63, cluster 22.",
+      "sourceExcerpt": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes.",
+      "citationUrl": "http://arxiv.org/abs/2612.51164v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
-      "url": "http://arxiv.org/abs/2612.51095v1",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "http://arxiv.org/abs/2612.51184v1",
       "source": "arXiv AI Systems Query",
       "category": "multi_agent_systems",
       "signal": "research",
-      "whyItMatters": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
-      "brief": "This paper is a multi agent systems lead from the research stream. Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks.",
+      "whyItMatters": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from... Read it as a research lead for multi agent systems, with the paper as the ground truth before any downstream commentary.",
+      "brief": "This paper is a multi agent systems lead from the research stream. Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior.",
       "technicalTakeaway": "The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "arXiv AI Systems Query; 82 trust, 100 topical match, 73 recency; local score 0.75, cluster 17.",
-      "sourceExcerpt": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks.",
-      "citationUrl": "http://arxiv.org/abs/2612.51095v1",
+      "evidence": "arXiv AI Systems Query; 82 trust, 68 topical match, 50 recency; local score 0.62, cluster 23.",
+      "sourceExcerpt": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior.",
+      "citationUrl": "http://arxiv.org/abs/2612.51184v1",
       "contextQuality": "source-grounded",
       "readTime": "paper skim"
     },
     {
-      "title": "dr5hn/countries-states-cities-database",
-      "url": "https://github.com/dr5hn/countries-states-cities-database",
+      "title": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "🌍 Discover our global repository of countries, states, and cities!... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "dr5hn/countries-states-cities-database is appearing as builder momentum, not as a verified product claim. 🌍 Discover our global repository of countries, states, and cities!",
+      "whyItMatters": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS:... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "ersinkoc/phonebox is appearing as builder momentum, not as a verified product claim. Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and...",
       "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 10,116 GitHub stars; local score 0.89, cluster 1.",
-      "sourceExcerpt": "🌍 Discover our global repository of countries, states, and cities!",
-      "citationUrl": "https://github.com/dr5hn/countries-states-cities-database",
+      "evidence": "GitHub AI Systems Search; 21,915 GitHub stars; local score 0.88, cluster 1.",
+      "sourceExcerpt": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and...",
+      "citationUrl": "https://github.com/ersinkoc/phonebox",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "source": "GitHub AI Systems Search",
+      "category": "developer_tools",
+      "signal": "builder-signal",
+      "whyItMatters": "Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock,... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "BerriAI/litellm is appearing as builder momentum, not as a verified product claim. The fastest, litest AI Gateway.",
+      "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 66,543 GitHub stars; local score 0.87, cluster 3.",
+      "sourceExcerpt": "The fastest, litest AI Gateway.",
+      "citationUrl": "https://github.com/BerriAI/litellm",
+      "contextQuality": "source-grounded",
+      "readTime": "3 min"
+    },
+    {
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "source": "GitHub AI Systems Search",
+      "category": "multi_agent_systems",
+      "signal": "builder-signal",
+      "whyItMatters": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "future-agi/future-agi is appearing as builder momentum, not as a verified product claim. Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
+      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "GitHub AI Systems Search; 8,815 GitHub stars; local score 0.88, cluster 2.",
+      "sourceExcerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications.",
+      "citationUrl": "https://github.com/future-agi/future-agi",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "watchlist": [
     {
-      "title": "raullenchai/Rapid-MLX",
-      "url": "https://github.com/raullenchai/Rapid-MLX",
-      "source": "GitHub AI Systems Search",
-      "category": "multi_agent_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX,... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "raullenchai/Rapid-MLX is appearing as builder momentum, not as a verified product claim. Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents.",
-      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 4,315 GitHub stars; local score 0.89, cluster 2.",
-      "sourceExcerpt": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents.",
-      "citationUrl": "https://github.com/raullenchai/Rapid-MLX",
-      "contextQuality": "source-grounded",
-      "readTime": "3 min"
-    },
-    {
-      "title": "ChrisChen667788/wind-comic",
-      "url": "https://github.com/ChrisChen667788/wind-comic",
+      "title": "Sagargupta16/awesome-mcp-servers",
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
       "source": "GitHub AI Systems Search",
       "category": "developer_tools",
       "signal": "builder-signal",
-      "whyItMatters": "Self-hosted AI video studio for short dramas and motion comics. Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "ChrisChen667788/wind-comic is appearing as builder momentum, not as a verified product claim. Self-hosted AI video studio for short dramas and motion comics.",
+      "whyItMatters": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+      "brief": "Sagargupta16/awesome-mcp-servers is appearing as builder momentum, not as a verified product claim. A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
       "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 789 GitHub stars; local score 0.86, cluster 3.",
-      "sourceExcerpt": "Self-hosted AI video studio for short dramas and motion comics.",
-      "citationUrl": "https://github.com/ChrisChen667788/wind-comic",
+      "evidence": "GitHub AI Systems Search; 1,300 GitHub stars; local score 0.84, cluster 5.",
+      "sourceExcerpt": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+      "citationUrl": "https://github.com/Sagargupta16/awesome-mcp-servers",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     },
     {
-      "title": "NVIDIA/SkillEvaluator",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "source": "GitHub AI Systems Search",
-      "category": "multi_agent_systems",
-      "signal": "builder-signal",
-      "whyItMatters": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic... Treat it as builder momentum in multi agent systems; the repository is a signal to inspect, not a primary claim by itself.",
-      "brief": "NVIDIA/SkillEvaluator is appearing as builder momentum, not as a verified product claim. Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
-      "technicalTakeaway": "Track the repository as a multi agent systems signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-      "evidence": "GitHub AI Systems Search; 5,734 GitHub stars; local score 0.85, cluster 5.",
-      "sourceExcerpt": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.",
-      "citationUrl": "https://github.com/NVIDIA/SkillEvaluator",
+      "title": "Tell HN: Going back to hand coding feels great in 2027",
+      "url": "https://news.ycombinator.com/item?id=51162049",
+      "source": "Hacker News",
+      "category": "developer_tools",
+      "signal": "community-signal",
+      "whyItMatters": "Hacker News discussion signal with 166 points and 132 comments. Treat it as an attention signal around developer tools; follow the original linked source before drawing conclusions.",
+      "brief": "This is an attention signal from a public discussion thread. Hacker News discussion signal with 166 points and 132 comments.",
+      "technicalTakeaway": "Treat the discussion as a demand or attention marker around developer tools, not as independent confirmation. Only thin public context was available, so this stays as a lighter note.",
+      "evidence": "Hacker News; 166 HN points; local score 0.73, cluster 20.",
+      "sourceExcerpt": "Hacker News discussion signal with 166 points and 132 comments.",
+      "citationUrl": "https://news.ycombinator.com/item?id=51162049",
+      "contextQuality": "thin public context",
+      "readTime": "3 min"
+    },
+    {
+      "title": "‼️ Microsoft Warns AI-Powered Cyberattacks Are Becoming Faster, Cheaper and Harder to Contain - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHJxTEc4aS1mMUV2QTY3ZHlTMG1YUFl5bjZnUjg1R3JDelJMX1IwaldtMkQ1RV9CUkktX29kUkJsek9mWlNrREx6VFd1QVRBZG9McU94NFE0elFIN1FmaGNyajRKZDdZaDdBdjZiM0VPSkZ6ZzBiTFMzT3FNZDE3WnlGSDkwcjdQUElNUUFn?oc=5",
+      "source": "Google News Fallback",
+      "category": "datacenter_power_compute",
+      "signal": "discovery",
+      "whyItMatters": "‼️ Microsoft Warns AI-Powered Cyberattacks Are Becoming Faster, Cheaper and Harder to Contain LinkedIn... Use it as discovery context for datacenter power compute until a stronger public source confirms the details.",
+      "brief": "This is a fallback discovery item for datacenter power compute. ‼️ Microsoft Warns AI-Powered Cyberattacks Are Becoming Faster, Cheaper and Harder to Contain LinkedIn",
+      "technicalTakeaway": "The systems angle is datacenter power compute; read it for operational impact on building, serving, securing, or scaling AI systems. The public metadata is strong enough for a compact self-contained read.",
+      "evidence": "Google News Fallback; 45 trust, 60 topical match, 91 recency; local score 0.54, cluster 25.",
+      "sourceExcerpt": "‼️ Microsoft Warns AI-Powered Cyberattacks Are Becoming Faster, Cheaper and Harder to Contain LinkedIn",
+      "citationUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHJxTEc4aS1mMUV2QTY3ZHlTMG1YUFl5bjZnUjg1R3JDelJMX1IwaldtMkQ1RV9CUkktX29kUkJsek9mWlNrREx6VFd1QVRBZG9McU94NFE0elFIN1FmaGNyajRKZDdZaDdBdjZiM0VPSkZ6ZzBiTFMzT3FNZDE3WnlGSDkwcjdQUElNUUFn?oc=5",
       "contextQuality": "source-grounded",
       "readTime": "3 min"
     }
   ],
   "deepDive": {
-    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
-    "url": "http://arxiv.org/abs/2612.50992v1",
+    "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+    "url": "http://arxiv.org/abs/2612.51164v1",
     "source": "arXiv AI Systems Query",
-    "category": "multi_agent_systems",
-    "summary": "This paper is a multi agent systems lead from the research stream. Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
+    "category": "inference_systems",
+    "summary": "This paper is a inference systems lead from the research stream. Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. It gets the longer read because the public context is source-grounded and the item is close to the systems layer.",
     "bullets": [
-      "What happened: This paper is a multi agent systems lead from the research stream. Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound.",
-      "Why it matters: The systems angle is multi agent systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
-      "Technical signal: research paper for multi agent systems.",
-      "Evidence: arXiv AI Systems Query; 82 trust, 100 topical match, 72 recency; local score 0.75, cluster 20."
+      "What happened: This paper is a inference systems lead from the research stream. Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes.",
+      "Why it matters: The systems angle is inference systems; the useful question is whether the method changes reliability, runtime behavior, governance, or infrastructure constraints. The public metadata is strong enough for a compact self-contained read.",
+      "Technical signal: research paper for inference systems.",
+      "Evidence: arXiv AI Systems Query; 82 trust, 70 topical match, 50 recency; local score 0.63, cluster 22."
     ]
   },
   "bookmark": {
-    "title": "dr5hn/countries-states-cities-database",
-    "url": "https://github.com/dr5hn/countries-states-cities-database",
+    "title": "ersinkoc/phonebox",
+    "url": "https://github.com/ersinkoc/phonebox",
     "source": "GitHub AI Systems Search",
     "category": "developer_tools",
     "signal": "builder-signal",
-    "whyItMatters": "🌍 Discover our global repository of countries, states, and cities!... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
-    "brief": "dr5hn/countries-states-cities-database is appearing as builder momentum, not as a verified product claim. 🌍 Discover our global repository of countries, states, and cities!",
+    "whyItMatters": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS:... Treat it as builder momentum in developer tools; the repository is a signal to inspect, not a primary claim by itself.",
+    "brief": "ersinkoc/phonebox is appearing as builder momentum, not as a verified product claim. Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and...",
     "technicalTakeaway": "Track the repository as a developer tools signal: stars, description, and recent activity suggest builder interest, while the source itself remains the citation. The public metadata is strong enough for a compact self-contained read.",
-    "evidence": "GitHub AI Systems Search; 10,116 GitHub stars; local score 0.89, cluster 1.",
-    "sourceExcerpt": "🌍 Discover our global repository of countries, states, and cities!",
-    "citationUrl": "https://github.com/dr5hn/countries-states-cities-database",
+    "evidence": "GitHub AI Systems Search; 21,915 GitHub stars; local score 0.88, cluster 1.",
+    "sourceExcerpt": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and...",
+    "citationUrl": "https://github.com/ersinkoc/phonebox",
     "contextQuality": "source-grounded",
     "readTime": "3 min"
   },
@@ -164,7 +164,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 268
+      "elapsedMs": 274
     },
     {
       "id": "google-ai",
@@ -173,7 +173,7 @@
       "status": "ok",
       "fetched": 20,
       "selected": 0,
-      "elapsedMs": 287
+      "elapsedMs": 224
     },
     {
       "id": "google-research",
@@ -182,7 +182,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 674
+      "elapsedMs": 605
     },
     {
       "id": "apple-ml-research",
@@ -191,7 +191,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 235
+      "elapsedMs": 270
     },
     {
       "id": "anthropic-sitemap",
@@ -200,7 +200,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 275
+      "elapsedMs": 348
     },
     {
       "id": "deepmind-sitemap",
@@ -209,7 +209,7 @@
       "status": "ok",
       "fetched": 36,
       "selected": 0,
-      "elapsedMs": 335
+      "elapsedMs": 332
     },
     {
       "id": "huggingface-blog",
@@ -217,8 +217,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 24,
-      "selected": 1,
-      "elapsedMs": 238
+      "selected": 0,
+      "elapsedMs": 263
     },
     {
       "id": "mit-ai",
@@ -226,8 +226,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 18,
-      "selected": 1,
-      "elapsedMs": 368
+      "selected": 0,
+      "elapsedMs": 310
     },
     {
       "id": "mit-machine-learning",
@@ -236,7 +236,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 318
+      "elapsedMs": 360
     },
     {
       "id": "bair-blog",
@@ -245,7 +245,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 562
+      "elapsedMs": 737
     },
     {
       "id": "meta-engineering",
@@ -254,7 +254,7 @@
       "status": "ok",
       "fetched": 9,
       "selected": 0,
-      "elapsedMs": 338
+      "elapsedMs": 369
     },
     {
       "id": "nvidia-blog",
@@ -263,7 +263,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 403
+      "elapsedMs": 373
     },
     {
       "id": "nvidia-developer",
@@ -272,7 +272,7 @@
       "status": "ok",
       "fetched": 24,
       "selected": 0,
-      "elapsedMs": 640
+      "elapsedMs": 526
     },
     {
       "id": "cloudflare-ai",
@@ -281,7 +281,7 @@
       "status": "ok",
       "fetched": 18,
       "selected": 0,
-      "elapsedMs": 419
+      "elapsedMs": 417
     },
     {
       "id": "aws-ml",
@@ -289,8 +289,8 @@
       "type": "rss",
       "status": "ok",
       "fetched": 20,
-      "selected": 2,
-      "elapsedMs": 475
+      "selected": 0,
+      "elapsedMs": 464
     },
     {
       "id": "azure-blog",
@@ -299,7 +299,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 666
+      "elapsedMs": 430
     },
     {
       "id": "semianalysis",
@@ -308,7 +308,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 432
+      "elapsedMs": 404
     },
     {
       "id": "databricks-blog",
@@ -317,7 +317,7 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 482
+      "elapsedMs": 470
     },
     {
       "id": "arxiv-ai-systems",
@@ -325,8 +325,8 @@
       "type": "arxiv",
       "status": "ok",
       "fetched": 35,
-      "selected": 4,
-      "elapsedMs": 1887
+      "selected": 2,
+      "elapsedMs": 1371
     },
     {
       "id": "github-ai-systems",
@@ -335,7 +335,7 @@
       "status": "ok",
       "fetched": 30,
       "selected": 4,
-      "elapsedMs": 1428
+      "elapsedMs": 1412
     },
     {
       "id": "github-ai-ml-blog",
@@ -344,16 +344,16 @@
       "status": "ok",
       "fetched": 10,
       "selected": 0,
-      "elapsedMs": 665
+      "elapsedMs": 495
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "type": "hn",
       "status": "ok",
-      "fetched": 28,
+      "fetched": 26,
       "selected": 2,
-      "elapsedMs": 754
+      "elapsedMs": 680
     },
     {
       "id": "google-news-fallback",
@@ -362,16 +362,16 @@
       "status": "ok",
       "fetched": 20,
       "selected": 4,
-      "elapsedMs": 746
+      "elapsedMs": 734
     }
   ],
   "stats": {
-    "fetched": 458,
-    "afterDedupe": 439,
-    "afterFreshness": 114,
-    "droppedStale": 325,
-    "selected": 18,
-    "clusters": 17,
+    "fetched": 456,
+    "afterDedupe": 437,
+    "afterFreshness": 72,
+    "droppedStale": 365,
+    "selected": 12,
+    "clusters": 11,
     "failures": 0,
     "pipeline": "statistical_ml"
   }
